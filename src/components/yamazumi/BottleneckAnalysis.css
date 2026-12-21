@@ -1,4 +1,4 @@
-```css
+
 /* =================================
    BOTTLENECK ANALYSIS
 ================================= */
@@ -13,7 +13,6 @@
 }
 
 /* Header */
-
 .bottleneck-header {
   display: flex;
   justify-content: space-between;
@@ -56,7 +55,6 @@
 }
 
 /* Summary */
-
 .bottleneck-summary {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -113,7 +111,6 @@
 }
 
 /* Table */
-
 .bottleneck-table-wrap {
   width: 100%;
   overflow-x: auto;
@@ -154,7 +151,6 @@
 }
 
 /* Rank */
-
 .bottleneck-rank {
   display: inline-flex;
   align-items: center;
@@ -169,14 +165,12 @@
 }
 
 /* Cycle Time */
-
 .bottleneck-cycle-time {
   color: #111111;
   font-weight: 800;
 }
 
 /* Difference */
-
 .bottleneck-difference {
   font-weight: 700;
 }
@@ -190,7 +184,6 @@
 }
 
 /* Risk */
-
 .bottleneck-risk {
   display: inline-flex;
   align-items: center;
@@ -222,7 +215,6 @@
 }
 
 /* Status */
-
 .bottleneck-status {
   display: inline-block;
   padding: 6px 9px;
@@ -242,7 +234,6 @@
 }
 
 /* Empty */
-
 .bottleneck-empty {
   padding: 35px !important;
   text-align: center;
@@ -250,7 +241,6 @@
 }
 
 /* Insight */
-
 .bottleneck-insight {
   display: flex;
   align-items: flex-start;
@@ -283,7 +273,6 @@
 }
 
 /* Responsive */
-
 @media (max-width: 768px) {
   .bottleneck-analysis {
     padding: 15px;
@@ -303,4 +292,42 @@
     padding: 13px;
   }
 
-  .bottleneck-summary-card
+  .bottleneck-summary-card strong {
+    font-size: 21px;
+  }
+
+  .bottleneck-table {
+    min-width: 850px;
+  }
+
+  .bottleneck-insight {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bottleneck-analysis {
+    padding: 12px;
+  }
+
+  .bottleneck-summary {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .bottleneck-summary-card {
+    padding: 11px;
+  }
+
+  .bottleneck-summary-card strong {
+    font-size: 19px;
+  }
+
+  .bottleneck-header h2 {
+    font-size: 17px;
+  }
+
+  .bottleneck-takt {
+    white-space: normal;
+  }
+}
