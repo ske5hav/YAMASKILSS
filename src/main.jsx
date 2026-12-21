@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 
 import App from './App';
 import { MyStoreProvider } from './context/Mystore';
@@ -14,5 +15,6 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <App />
       </MyStoreProvider>
     </BrowserRouter>
+    <Analytics />
   </React.StrictMode>
 );
