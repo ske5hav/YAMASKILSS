@@ -19,7 +19,7 @@ import {
   taktOf
 } from '../../../utils/skills';
 
-import './YamaziniBoard.css';
+import "./Yamaziniboard.css";
 
 export default function Yamaziniboard() {
   const {
