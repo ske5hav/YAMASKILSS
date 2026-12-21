@@ -1,0 +1,986 @@
+
+/* =========================================
+   YAMASKILL - YAMAZUMI INPUT BOARD
+   PREMIUM BLACK + RED + WHITE THEME
+========================================= */
+
+.wrap.yi {
+  width: calc(100% - 60px);
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 28px 10px 50px;
+  display: grid;
+  gap: 26px;
+  box-sizing: border-box;
+  color: #202020;
+}
+
+.wrap.yi > * {
+  min-width: 0;
+}
+
+/* =========================================
+   WELCOME HEADER
+========================================= */
+
+.yi-welcome {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 30px;
+  overflow: hidden;
+  border-radius: 14px;
+  border-left: 5px solid #D71920;
+  background: linear-gradient(120deg, #111111, #242424);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.yi-welcome::after {
+  content: '';
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  right: 12%;
+  top: -130px;
+  border: 35px solid rgba(215, 25, 32, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.yi-welcome-content,
+.yi-welcome-actions {
+  position: relative;
+  z-index: 1;
+}
+
+.yi-welcome-content {
+  max-width: 750px;
+}
+
+.yi-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: #D71920;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.yi-welcome h1 {
+  margin: 0 0 10px;
+  color: #FFFFFF;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.yi-welcome-content > p {
+  max-width: 650px;
+  margin: 0;
+  color: #BBBBBB;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.yi-welcome-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.yi-welcome-info span {
+  padding: 7px 12px;
+  border: 1px solid #444444;
+  border-radius: 6px;
+  background: #292929;
+  color: #EEEEEE;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.yi-welcome-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.yi-welcome-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 16px;
+  border: 1px solid #555555;
+  border-radius: 7px;
+  background: #292929;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.yi-welcome-actions .btn:hover {
+  border-color: #D71920;
+  background: #D71920;
+  transform: translateY(-2px);
+}
+
+.yi-live-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #BBBBBB;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.yi-live-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #20B875;
+  box-shadow: 0 0 0 4px rgba(32, 184, 117, 0.13);
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.yi-section {
+  display: grid;
+  gap: 15px;
+  min-width: 0;
+}
+
+.yi-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.yi-section-heading .yi-eyebrow {
+  margin-bottom: 6px;
+}
+
+.yi-section-heading h2 {
+  margin: 0 0 6px;
+  color: #171717;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.yi-section-heading p {
+  margin: 0;
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   KPI STAT CARDS
+========================================= */
+
+.yi-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.yi-stat-card {
+  position: relative;
+  min-width: 0;
+  padding: 21px;
+  overflow: hidden;
+  border: 1px solid #E8E8E8;
+  border-radius: 11px;
+  background: #FFFFFF;
+  box-shadow: 0 3px 13px rgba(0, 0, 0, 0.045);
+  transition: 0.2s ease;
+}
+
+.yi-stat-card:hover {
+  border-color: #E9B5B7;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.07);
+}
+
+.yi-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 39px;
+  height: 39px;
+  margin-bottom: 16px;
+  border-radius: 9px;
+  background: #FFF0F0;
+  color: #D71920;
+  font-size: 19px;
+}
+
+.yi-stat-card > span {
+  display: block;
+  margin-bottom: 8px;
+  color: #777777;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.yi-stat-card > strong {
+  display: block;
+  color: #171717;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.yi-stat-card > small {
+  display: block;
+  margin-top: 8px;
+  color: #999999;
+  font-size: 10px;
+}
+
+/* =========================================
+   COMMON CARD
+========================================= */
+
+.wrap.yi .card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 22px;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.045);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wrap.yi .card:hover {
+  border-color: #F1B8BA;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.wrap.yi .card h3,
+.wrap.yi .card h2 {
+  margin-top: 0;
+  color: #111111;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.wrap.yi .card p {
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   TAKT TIME CONFIGURATION
+========================================= */
+
+.yi-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.yi-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #333333;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.yi-fields input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #DCDCDC;
+  border-radius: 7px;
+  outline: none;
+  background: #FFFFFF;
+  color: #202020;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.yi-fields input:hover,
+.yi-fields input:focus {
+  border-color: #D71920;
+}
+
+.yi-fields input:focus {
+  box-shadow: 0 0 0 3px rgba(215, 25, 32, 0.1);
+}
+
+.yi-takt-result {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  min-height: 75px;
+  padding: 14px 18px;
+  border: 1px solid #F1C6C8;
+  border-left: 4px solid #D71920;
+  border-radius: 8px;
+  background: #FFF6F6;
+}
+
+.yi-takt-result span {
+  color: #777777;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.yi-takt-result strong {
+  color: #D71920;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.yi-takt-result small {
+  color: #888888;
+  font-size: 10px;
+}
+
+/* =========================================
+   DEPARTMENT FILTER
+========================================= */
+
+.wrap.yi .chips {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 15px;
+  border: 1px solid #E5E5E5;
+  border-radius: 10px;
+  background: #FFFFFF;
+}
+
+.wrap.yi .chip {
+  padding: 9px 17px;
+  border: 1px solid #E0E0E0;
+  border-radius: 30px;
+  background: #F5F5F5;
+  color: #444444;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.wrap.yi .chip:hover {
+  border-color: #D71920;
+  background: #FFF1F1;
+  color: #D71920;
+}
+
+.wrap.yi .chip.on {
+  border-color: #D71920;
+  background: #D71920;
+  color: #FFFFFF;
+  box-shadow: 0 3px 9px rgba(215, 25, 32, 0.2);
+}
+
+/* =========================================
+   TIME SUMMARY STRIP
+========================================= */
+
+.yi-summary-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.yi-summary-strip > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #E7E7E7;
+  border-radius: 9px;
+  background: #FFFFFF;
+}
+
+.yi-summary-strip span {
+  color: #777777;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.yi-summary-strip strong {
+  color: #202020;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.yi-summary-strip > div:first-child {
+  border-top: 3px solid #16A36A;
+}
+
+.yi-summary-strip > div:nth-child(2) {
+  border-top: 3px solid #3478D4;
+}
+
+.yi-summary-strip > div:nth-child(3) {
+  border-top: 3px solid #D71920;
+}
+
+.yi-summary-strip > div:nth-child(4) {
+  border-top: 3px solid #111111;
+}
+
+/* =========================================
+   OPERATOR ALLOCATION SUMMARY
+========================================= */
+
+.yi-allocation-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.yi-allocation-summary > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 17px 19px;
+  border: 1px solid #E6E6E6;
+  border-radius: 9px;
+  background: #FFFFFF;
+}
+
+.yi-allocation-summary span {
+  color: #666666;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.yi-allocation-summary strong {
+  color: #171717;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+/* =========================================
+   TABLE WRAPPER
+========================================= */
+
+.wrap.yi .table-wrap {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 15px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 1px solid #E5E5E5;
+  border-radius: 9px;
+  background: #FFFFFF;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* =========================================
+   TABLE
+========================================= */
+
+.wrap.yi table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+  background: #FFFFFF;
+}
+
+.wrap.yi thead {
+  background: #F3F3F3;
+}
+
+.wrap.yi th {
+  padding: 15px 14px;
+  border-bottom: 2px solid #D71920;
+  color: #222222;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.wrap.yi td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #EEEEEE;
+  color: #444444;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.wrap.yi tbody tr {
+  transition: background 0.2s ease;
+}
+
+.wrap.yi tbody tr:hover {
+  background: #FFF7F7;
+}
+
+.wrap.yi tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.wrap.yi td strong {
+  display: block;
+  color: #202020;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.wrap.yi td small {
+  display: block;
+  margin-top: 4px;
+  color: #888888;
+  font-size: 10px;
+}
+
+/* =========================================
+   NUMBER INPUT
+========================================= */
+
+.wrap.yi .num {
+  width: 85px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 9px 10px;
+  border: 1px solid #DDDDDD;
+  border-radius: 6px;
+  outline: none;
+  background: #FFFFFF;
+  color: #202020;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.wrap.yi .num:hover,
+.wrap.yi .num:focus {
+  border-color: #D71920;
+}
+
+.wrap.yi .num:focus {
+  box-shadow: 0 0 0 3px rgba(215, 25, 32, 0.1);
+}
+
+/* =========================================
+   SELECT DROPDOWN
+========================================= */
+
+.wrap.yi select {
+  appearance: none;
+  width: 100%;
+  min-width: 150px;
+  box-sizing: border-box;
+  padding: 10px 34px 10px 12px;
+  border: 1px solid #D1D1D1;
+  border-radius: 7px;
+  background-color: #FFFFFF;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23D71920' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 11px center;
+  color: #202020;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.wrap.yi select:hover {
+  border-color: #D71920;
+  background-color: #FFF8F8;
+}
+
+.wrap.yi select:focus {
+  border-color: #D71920;
+  box-shadow: 0 0 0 3px rgba(215, 25, 32, 0.12);
+}
+
+.wrap.yi select option {
+  background: #FFFFFF;
+  color: #202020;
+}
+
+.wrap.yi select:disabled {
+  background-color: #F5F5F5;
+  color: #777777;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* =========================================
+   ILUO LEVEL
+========================================= */
+
+.wrap.yi .lv {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* =========================================
+   QUALIFICATION TAGS
+========================================= */
+
+.wrap.yi .tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.wrap.yi .tag-green {
+  border: 1px solid #B7E4C7;
+  background: #E8F7ED;
+  color: #15803D;
+}
+
+.wrap.yi .tag-amber {
+  border: 1px solid #F5D69A;
+  background: #FFF5DF;
+  color: #A16207;
+}
+
+/* =========================================
+   OPERATION BALANCE STATUS
+========================================= */
+
+.yi-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.yi-status-success {
+  border: 1px solid #B7E4C7;
+  background: #E8F7ED;
+  color: #15803D;
+}
+
+.yi-status-warning {
+  border: 1px solid #F5D69A;
+  background: #FFF5DF;
+  color: #A16207;
+}
+
+.yi-status-danger {
+  border: 1px solid #F2B8B8;
+  background: #FFF0F0;
+  color: #D71920;
+}
+
+.yi-status-neutral {
+  border: 1px solid #DDDDDD;
+  background: #F4F4F4;
+  color: #666666;
+}
+
+/* =========================================
+   BOTTOM ACTION
+========================================= */
+
+.yi-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 21px 23px;
+  border: 1px solid #E5E5E5;
+  border-radius: 11px;
+  background: #FFFFFF;
+}
+
+.yi-bottom strong {
+  display: block;
+  color: #171717;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.yi-bottom p {
+  margin: 5px 0 0;
+  color: #888888;
+  font-size: 11px;
+}
+
+.yi-bottom .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 17px;
+  border: 1px solid #D71920;
+  border-radius: 7px;
+  background: #D71920;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.yi-bottom .btn:hover {
+  border-color: #A90F15;
+  background: #A90F15;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.wrap.yi button:focus-visible,
+.wrap.yi a:focus-visible,
+.wrap.yi input:focus-visible,
+.wrap.yi select:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .yi-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .yi-summary-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .wrap.yi {
+    width: calc(100% - 40px);
+    gap: 20px;
+    padding: 22px 8px 40px;
+  }
+
+  .yi-welcome {
+    padding: 24px;
+  }
+
+  .wrap.yi .card {
+    padding: 18px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .wrap.yi {
+    width: calc(100% - 24px);
+    gap: 17px;
+    padding: 18px 5px 30px;
+  }
+
+  .yi-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .yi-welcome h1 {
+    font-size: 23px;
+  }
+
+  .yi-welcome-content > p {
+    font-size: 12px;
+  }
+
+  .yi-welcome-actions {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .yi-welcome-actions .btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .yi-section-heading h2 {
+    font-size: 17px;
+  }
+
+  .yi-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .yi-stat-card {
+    padding: 15px;
+  }
+
+  .yi-stat-card > strong {
+    font-size: 23px;
+  }
+
+  .yi-summary-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .yi-summary-strip > div {
+    padding: 14px;
+  }
+
+  .yi-summary-strip strong {
+    font-size: 18px;
+  }
+
+  .yi-allocation-summary {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .yi-allocation-summary > div {
+    padding: 14px 16px;
+  }
+
+  .yi-fields {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .wrap.yi .card {
+    padding: 15px;
+  }
+
+  .wrap.yi .chips {
+    padding: 12px;
+  }
+
+  .wrap.yi .chip {
+    padding: 8px 13px;
+    font-size: 11px;
+  }
+
+  .wrap.yi table {
+    min-width: 850px;
+  }
+
+  .yi-bottom {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 17px;
+  }
+
+  .yi-bottom .btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .wrap.yi {
+    width: calc(100% - 16px);
+    padding: 14px 4px 25px;
+  }
+
+  .yi-welcome {
+    padding: 16px;
+  }
+
+  .yi-welcome h1 {
+    font-size: 20px;
+  }
+
+  .yi-welcome-info {
+    gap: 7px;
+  }
+
+  .yi-welcome-info span {
+    font-size: 10px;
+  }
+
+  .yi-stat-card {
+    padding: 12px;
+  }
+
+  .yi-stat-card > strong {
+    font-size: 20px;
+  }
+
+  .yi-stat-card > span {
+    font-size: 10px;
+  }
+
+  .yi-section-heading h2 {
+    font-size: 15px;
+  }
+
+  .wrap.yi .card {
+    padding: 12px;
+  }
+
+  .wrap.yi .chip {
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .wrap.yi .num {
+    width: 75px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .wrap.yi *,
+  .wrap.yi *::before,
+  .wrap.yi *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}

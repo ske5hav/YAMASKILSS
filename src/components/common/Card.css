@@ -1,0 +1,99 @@
+```css
+/* =================================
+   CARD CONTAINER
+================================= */
+
+.card {
+  width: 100%;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  color: #333333;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+/* =================================
+   CARD HEADER
+================================= */
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+/* CARD HEADER TITLE */
+
+.card-head h3 {
+  margin: 0;
+  color: #171717;
+  font-size: 17px;
+  font-weight: 750;
+  letter-spacing: -0.3px;
+  line-height: 1.4;
+}
+
+/* CARD SUBTITLE */
+
+.card-head p {
+  margin: 6px 0 0;
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =================================
+   CARD CONTENT
+================================= */
+
+.card > p {
+  color: #555555;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.card .muted {
+  color: #888888;
+}
+
+.card strong,
+.card b {
+  color: #171717;
+}
+
+.card .highlight {
+  color: #dc2626;
+}
+
+/* =================================
+   CARD HOVER
+================================= */
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  border-color: #dc2626;
+  box-shadow: 0 8px 25px rgba(220, 38, 38, 0.10);
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 576px) {
+  .card {
+    padding: 15px;
+  }
+
+  .card-head {
+    gap: 10px;
+  }
+
+  .card-head h3 {
+    font-size: 15px;
+  }
+}
+```

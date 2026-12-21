@@ -1,0 +1,179 @@
+```css
+/* =================================
+   AUTH FORM
+================================= */
+
+.auth-form {
+  color: #202020;
+  width: 100%;
+}
+
+.auth-form h1 {
+  color: #111111;
+  font-size: 2rem;
+  margin: 0 0 6px;
+  font-weight: 750;
+}
+
+.auth-sub {
+  color: #777777;
+  margin: 0 0 22px;
+}
+
+/* =================================
+   LABELS & INPUTS
+================================= */
+
+.auth-form label {
+  color: #202020;
+}
+
+.auth-form input {
+  background: #ffffff;
+  border: 1px solid #d1d1d1;
+  color: #202020;
+  border-radius: 7px;
+  transition: all 0.25s ease;
+}
+
+.auth-form input::placeholder {
+  color: #999999;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #d71920;
+  box-shadow: 0 0 0 3px rgba(215, 25, 32, 0.10);
+}
+
+/* =================================
+   PASSWORD FIELD
+================================= */
+
+.pw {
+  position: relative;
+}
+
+.pw input {
+  padding-right: 64px;
+}
+
+.pw-btn {
+  position: absolute;
+  right: 8px;
+  top: 14px;
+
+  background: none;
+  border: 0;
+
+  color: #d71920;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  transition: color 0.25s ease;
+}
+
+.pw-btn:hover {
+  color: #a90f15;
+}
+
+/* =================================
+   AUTH ROW
+================================= */
+
+.auth-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2px 0 14px;
+}
+
+/* CHECKBOX */
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-weight: 400;
+}
+
+.check input {
+  width: auto;
+  margin: 0;
+  accent-color: #d71920;
+}
+
+/* =================================
+   MESSAGE ALERTS
+================================= */
+
+.msg {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+  border: 1px solid transparent;
+}
+
+/* SUCCESS */
+
+.msg.ok {
+  background: rgba(22, 163, 106, 0.10);
+  color: #087c4c;
+  border-color: rgba(22, 163, 106, 0.22);
+}
+
+/* ERROR */
+
+.msg.err {
+  background: rgba(215, 25, 32, 0.08);
+  color: #a90f15;
+  border-color: rgba(215, 25, 32, 0.20);
+}
+
+/* INFO */
+
+.msg.info {
+  background: #f5f5f5;
+  color: #555555;
+  border-color: #e5e5e5;
+}
+
+/* =================================
+   AUTH SWITCH
+================================= */
+
+.auth-switch {
+  text-align: center;
+  margin: 18px 0 0;
+
+  font-size: 0.9rem;
+  color: #777777;
+}
+
+.auth-switch a {
+  color: #d71920;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.auth-switch a:hover {
+  color: #a90f15;
+  text-decoration: underline;
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-form input,
+  .pw-btn,
+  .auth-switch a {
+    transition: none !important;
+  }
+}

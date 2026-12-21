@@ -1,0 +1,323 @@
+
+/* =====================================
+   OPERATION TABLE - WRAPPER
+===================================== */
+
+.operation-table-wrapper {
+  width: 100%;
+  min-width: 0;
+  background: #FFFFFF;
+  border: 1px solid var(--line, #E5E5E5);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* =====================================
+   TABLE TOP
+===================================== */
+
+.operation-table-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 22px;
+  border-bottom: 1px solid var(--line, #E5E5E5);
+}
+
+.operation-table-top h3 {
+  margin: 0 0 5px;
+  color: var(--text, #202020);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.operation-table-top p {
+  margin: 0;
+  color: var(--muted, #777777);
+  font-size: 12px;
+}
+
+.operation-total {
+  flex-shrink: 0;
+  padding: 7px 12px;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =====================================
+   TABLE SCROLL
+===================================== */
+
+.operation-table-scroll {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #D1D1D1 transparent;
+  -webkit-overflow-scrolling: touch;
+}
+
+.operation-table {
+  width: 100%;
+  min-width: 1050px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* =====================================
+   TABLE HEADER
+===================================== */
+
+.operation-table thead {
+  background: #F5F5F5;
+}
+
+.operation-table th {
+  padding: 14px 16px;
+  color: #777777;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+/* =====================================
+   TABLE BODY
+===================================== */
+
+.operation-table td {
+  padding: 15px 16px;
+  color: #404040;
+  font-size: 12px;
+  border-top: 1px solid var(--line, #E5E5E5);
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.operation-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.operation-table tbody tr:hover {
+  background: #FFF5F5;
+}
+
+/* =====================================
+   OPERATION NAME
+===================================== */
+
+.operation-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.operation-name-cell strong {
+  color: var(--text, #202020);
+  font-size: 12px;
+}
+
+.operation-row-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 7px;
+}
+
+/* =====================================
+   OPERATION ID
+===================================== */
+
+.operation-id {
+  padding: 5px 8px;
+  color: #555555;
+  background: #F0F0F0;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* =====================================
+   DEPARTMENT
+===================================== */
+
+.operation-department {
+  color: #404040;
+  font-weight: 600;
+}
+
+/* =====================================
+   MACHINE / ASSIGNED
+===================================== */
+
+.operation-machine,
+.operation-assigned {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #666666;
+}
+
+.operation-machine svg,
+.operation-assigned svg {
+  color: #999999;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   MANPOWER STATUS
+===================================== */
+
+.manpower-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.manpower-status.sufficient {
+  color: #15803D;
+  background: #DCFCE7;
+}
+
+.manpower-status.shortage {
+  color: #B91C1C;
+  background: #FEE2E2;
+}
+
+/* Zero Manpower Requirement */
+
+.manpower-status.no-requirement {
+  color: #64748B;
+  background: #F1F5F9;
+}
+
+/* =====================================
+   OPERATION ACTIONS
+===================================== */
+
+.operation-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.operation-action {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+/* View */
+
+.operation-action.view {
+  color: #3478D4;
+  background: #EFF6FF;
+}
+
+.operation-action.view:hover:not(:disabled) {
+  border-color: #3478D4;
+}
+
+/* Edit */
+
+.operation-action.edit {
+  color: #D71920;
+  background: #FFF0F0;
+}
+
+.operation-action.edit:hover:not(:disabled) {
+  border-color: #D71920;
+}
+
+/* Delete */
+
+.operation-action.delete {
+  color: #D71920;
+  background: #FFF0F0;
+}
+
+.operation-action.delete:hover:not(:disabled) {
+  border-color: #D71920;
+}
+
+/* Common Action Hover */
+
+.operation-action:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(0.96);
+}
+
+.operation-action:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 2px;
+}
+
+.operation-action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .operation-table-top {
+    padding: 15px;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .operation-table-top h3 {
+    font-size: 15px;
+  }
+
+  .operation-total {
+    font-size: 11px;
+    padding: 6px 9px;
+  }
+}
+
+@media (max-width: 380px) {
+  .operation-table-top {
+    flex-wrap: wrap;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .operation-table tbody tr,
+  .operation-action {
+    transition: none;
+  }
+
+  .operation-action:hover:not(:disabled) {
+    transform: none;
+  }
+}

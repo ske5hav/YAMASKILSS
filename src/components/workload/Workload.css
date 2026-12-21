@@ -1,0 +1,58 @@
+
+```css
+/* WORKLOAD LIST */
+
+.wl {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line, #E5E5E5);
+}
+
+.wl:last-child {
+  border: 0;
+}
+
+.wl-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text, #202020);
+}
+
+.wl-bar {
+  height: 8px;
+  background: var(--bg, #F5F5F5);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 8px 0 4px;
+}
+
+.wl-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.6s ease;
+}
+
+.wl-bar .ok {
+  background: #16A36A;
+}
+
+.wl-bar .short {
+  background: #F59E0B;
+}
+
+.wl small {
+  color: var(--muted, #777777);
+  font-size: 12px;
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .wl-bar i {
+    transition: none;
+  }
+}
+```

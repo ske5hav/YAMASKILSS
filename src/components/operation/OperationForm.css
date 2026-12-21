@@ -1,0 +1,223 @@
+
+/* =====================================
+   OPERATION FORM
+===================================== */
+
+.operation-form {
+  width: 100%;
+  min-width: 0;
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--line, #E5E5E5);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.operation-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line, #E5E5E5);
+}
+
+.operation-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.operation-form-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 9px;
+}
+
+.operation-form-header h3 {
+  margin: 0 0 5px;
+  color: var(--text, #202020);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.operation-form-header p {
+  margin: 0;
+  color: var(--muted, #777777);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.operation-form-close {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #666666;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.operation-form-close:hover:not(:disabled) {
+  color: #D71920;
+  background: #FFF0F0;
+  border-color: #D71920;
+}
+
+.operation-form-close:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   FIELDS
+===================================== */
+
+.operation-form-fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.operation-form-fieldset:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.operation-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.operation-form-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line, #E5E5E5);
+}
+
+.operation-form-cancel,
+.operation-form-submit {
+  min-height: 40px;
+  padding: 0 20px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.operation-form-cancel {
+  color: #404040;
+  background: #FFFFFF;
+  border: 1px solid #D1D1D1;
+}
+
+.operation-form-cancel:hover:not(:disabled) {
+  color: #202020;
+  background: #F5F5F5;
+  border-color: #A3A3A3;
+}
+
+.operation-form-submit {
+  color: #FFFFFF;
+  background: #D71920;
+  border: 1px solid #D71920;
+}
+
+.operation-form-submit:hover:not(:disabled) {
+  background: #A90F15;
+  border-color: #A90F15;
+}
+
+.operation-form-cancel:disabled,
+.operation-form-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   KEYBOARD ACCESSIBILITY
+===================================== */
+
+.operation-form-close:focus-visible,
+.operation-form-cancel:focus-visible,
+.operation-form-submit:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 650px) {
+  .operation-form {
+    padding: 16px;
+  }
+
+  .operation-form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .operation-form-footer {
+    flex-direction: column-reverse;
+  }
+
+  .operation-form-footer button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .operation-form-header h3 {
+    font-size: 16px;
+  }
+
+  .operation-form-heading {
+    gap: 9px;
+  }
+
+  .operation-form-icon {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .operation-form-close,
+  .operation-form-cancel,
+  .operation-form-submit {
+    transition: none;
+  }
+}

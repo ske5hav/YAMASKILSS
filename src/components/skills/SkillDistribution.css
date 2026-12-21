@@ -1,0 +1,242 @@
+
+/* =====================================
+   SKILL DISTRIBUTION
+===================================== */
+
+.skill-distribution {
+  width: 100%;
+  padding: 22px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.skill-distribution-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.skill-distribution-header h3 {
+  margin: 0 0 5px;
+  color: #202020;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.skill-distribution-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 12px;
+}
+
+.skill-distribution-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 9px;
+}
+
+/* =====================================
+   SUMMARY
+===================================== */
+
+.skill-distribution-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.distribution-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px;
+  background: #F5F5F5;
+  border: 1px solid #E5E5E5;
+  border-radius: 9px;
+}
+
+.summary-icon {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 7px;
+}
+
+.independent-icon {
+  color: #15803D;
+  background: #DCFCE7;
+}
+
+.distribution-summary-card span {
+  display: block;
+  margin-bottom: 4px;
+  color: #777777;
+  font-size: 10px;
+}
+
+.distribution-summary-card h2 {
+  margin: 0;
+  color: #202020;
+  font-size: 20px;
+}
+
+/* =====================================
+   SKILL DISTRIBUTION LIST
+===================================== */
+
+.skill-distribution-list {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+.skill-level-item {
+  width: 100%;
+}
+
+/* =====================================
+   SKILL LEVEL TOP
+===================================== */
+
+.skill-level-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.skill-level-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-level-badge {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.skill-level-info h4 {
+  margin: 0 0 4px;
+  color: #202020;
+  font-size: 12px;
+}
+
+.skill-level-info p {
+  margin: 0;
+  color: #777777;
+  font-size: 10px;
+}
+
+/* =====================================
+   SKILL LEVEL COUNT
+===================================== */
+
+.skill-level-count {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-level-count strong {
+  color: #202020;
+  font-size: 13px;
+}
+
+.skill-level-count span {
+  min-width: 38px;
+  color: #777777;
+  font-size: 11px;
+  text-align: right;
+}
+
+/* =====================================
+   SKILL PROGRESS
+===================================== */
+
+.skill-progress-track {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  background: #EEEEEE;
+  border-radius: 20px;
+}
+
+.skill-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+/* =====================================
+   SKILL DISTRIBUTION FOOTER
+===================================== */
+
+.skill-distribution-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  padding: 15px;
+  color: #555555;
+  background: #F5F5F5;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.skill-distribution-footer strong {
+  color: #15803D;
+  font-size: 17px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 500px) {
+  .skill-distribution {
+    padding: 15px;
+  }
+
+  .skill-distribution-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-level-count {
+    gap: 7px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-progress-fill {
+    transition: none;
+  }
+}

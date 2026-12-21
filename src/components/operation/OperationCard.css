@@ -1,0 +1,257 @@
+
+/* =====================================
+   OPERATION CARD
+===================================== */
+
+.operation-card {
+  width: 100%;
+  min-width: 0;
+  padding: 19px;
+  background: #FFFFFF;
+  border: 1px solid var(--line, #E5E5E5);
+  border-radius: 11px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.operation-card:hover {
+  border-color: #D71920;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.operation-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.operation-card-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 9px;
+}
+
+.operation-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.operation-card-actions button {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #777777;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.operation-card-actions button:first-child:hover:not(:disabled) {
+  color: #15803D;
+  border-color: #15803D;
+  background: #F0FDF4;
+}
+
+.operation-card-actions button:nth-child(2):hover:not(:disabled) {
+  color: #3478D4;
+  border-color: #3478D4;
+  background: #EFF6FF;
+}
+
+.operation-card-actions button:last-child:hover:not(:disabled) {
+  color: #D71920;
+  border-color: #D71920;
+  background: #FFF0F0;
+}
+
+.operation-card-actions button:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 2px;
+}
+
+.operation-card-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   CONTENT
+===================================== */
+
+.operation-card-content {
+  min-width: 0;
+  margin-top: 19px;
+}
+
+.operation-card-id {
+  display: inline-block;
+  max-width: 100%;
+  padding: 4px 8px;
+  color: #555555;
+  background: #F0F0F0;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.operation-card-content h3 {
+  margin: 10px 0 14px;
+  color: var(--text, #202020);
+  font-size: 16px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.operation-card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.operation-card-meta div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: var(--muted, #777777);
+  font-size: 12px;
+}
+
+.operation-card-meta span {
+  overflow-wrap: anywhere;
+}
+
+.operation-card-meta svg {
+  flex-shrink: 0;
+  color: #D71920;
+}
+
+/* =====================================
+   MANPOWER
+===================================== */
+
+.operation-card-manpower {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line, #E5E5E5);
+}
+
+.operation-manpower-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.operation-manpower-heading span {
+  color: var(--muted, #777777);
+  font-size: 11px;
+}
+
+.operation-manpower-heading strong {
+  color: var(--text, #202020);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.operation-progress-track {
+  height: 7px;
+  margin-top: 11px;
+  overflow: hidden;
+  background: #EEEEEE;
+  border-radius: 20px;
+}
+
+.operation-progress-fill {
+  height: 100%;
+  background: #16A36A;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.operation-manpower-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.operation-manpower-footer div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted, #777777);
+  font-size: 11px;
+}
+
+.operation-manpower-footer div svg {
+  flex-shrink: 0;
+  color: #D71920;
+}
+
+/* =====================================
+   SHORTAGE / COVERED STATUS
+===================================== */
+
+.operation-shortage,
+.operation-covered {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.operation-shortage {
+  color: #D71920;
+}
+
+.operation-covered {
+  color: #15803D;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+  .operation-card {
+    padding: 15px;
+  }
+
+  .operation-card-content h3 {
+    font-size: 15px;
+  }
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .operation-card,
+  .operation-card-actions button,
+  .operation-progress-fill {
+    transition: none;
+  }
+
+  .operation-card:hover {
+    transform: none;
+  }
+}

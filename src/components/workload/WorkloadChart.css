@@ -1,0 +1,362 @@
+
+```css
+/* =====================================
+   WORKLOAD CHART
+   YAMASKILL - BLACK RED WHITE THEME
+===================================== */
+
+.workload-chart {
+  width: 100%;
+  padding: 22px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.workload-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.workload-chart-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.workload-chart-title svg {
+  color: #D71920;
+}
+
+.workload-chart-title h3 {
+  margin: 0;
+  color: #111111;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.workload-chart-header p {
+  margin: 7px 0 0;
+  color: #777777;
+  font-size: 12px;
+}
+
+/* TAKT BADGE */
+
+.workload-takt-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  color: #A90F15;
+  background: #FCEBEC;
+  border: 1px solid #F3D0D2;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* SUMMARY CARDS */
+
+.workload-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.workload-summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 15px;
+  background: #F5F5F5;
+  border: 1px solid #E5E5E5;
+  border-radius: 9px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.workload-summary-card:hover {
+  border-color: #D71920;
+  box-shadow: 0 4px 12px rgba(215, 25, 32, 0.07);
+}
+
+.workload-summary-card span {
+  color: #777777;
+  font-size: 11px;
+}
+
+.workload-summary-card strong {
+  color: #111111;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.workload-summary-card.balanced strong {
+  color: #16A36A;
+}
+
+.workload-summary-card.overloaded strong {
+  color: #D71920;
+}
+
+/* CHART LEGEND */
+
+.workload-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+  margin-bottom: 22px;
+}
+
+.workload-legend span,
+.workload-chart-footer span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #777777;
+  font-size: 10px;
+}
+
+.workload-legend i,
+.workload-chart-footer i {
+  width: 9px;
+  height: 9px;
+  display: inline-block;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+/* LEGEND COLORS */
+
+.legend-va {
+  background: #16A36A;
+}
+
+.legend-nnva {
+  background: #3478D4;
+}
+
+.legend-waste {
+  background: #F59E0B;
+}
+
+.legend-takt {
+  background: #D71920;
+}
+
+/* CHART BODY */
+
+.workload-chart-body {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.workload-operation {
+  min-width: 0;
+}
+
+.workload-operation-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.workload-operation-info > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.workload-operation-info strong {
+  color: #202020;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.workload-operation-info span {
+  color: #777777;
+  font-size: 10px;
+}
+
+/* OPERATION TIME */
+
+.workload-operation-time {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.workload-operation-time > strong {
+  color: #111111;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.over-takt-label,
+.within-takt-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px !important;
+  white-space: nowrap;
+}
+
+.over-takt-label {
+  color: #D71920 !important;
+}
+
+.within-takt-label {
+  color: #16A36A !important;
+}
+
+/* WORKLOAD BAR */
+
+.workload-bar-container {
+  position: relative;
+  width: 100%;
+  height: 19px;
+}
+
+.workload-bar {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  overflow: hidden;
+  background: #E5E5E5;
+  border-radius: 5px;
+}
+
+.workload-bar-va {
+  height: 100%;
+  background: #16A36A;
+}
+
+.workload-bar-nnva {
+  height: 100%;
+  background: #3478D4;
+}
+
+.workload-bar-waste {
+  height: 100%;
+  background: #F59E0B;
+}
+
+/* TAKT LINE */
+
+.workload-takt-line {
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  width: 2px;
+  background: #D71920;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* TIME BREAKDOWN */
+
+.workload-time-breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 9px;
+}
+
+.workload-time-breakdown span {
+  color: #777777;
+  font-size: 10px;
+}
+
+/* EMPTY STATE */
+
+.workload-empty {
+  padding: 45px 15px;
+  text-align: center;
+  color: #777777;
+}
+
+.workload-empty svg {
+  color: #D71920;
+}
+
+.workload-empty h4 {
+  margin: 12px 0 6px;
+  color: #202020;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.workload-empty p {
+  margin: 0;
+  color: #777777;
+  font-size: 11px;
+}
+
+/* CHART FOOTER */
+
+.workload-chart-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #E5E5E5;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 768px) {
+  .workload-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workload-chart-header {
+    flex-direction: column;
+  }
+
+  .workload-chart-footer {
+    flex-direction: column;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+  .workload-chart {
+    padding: 15px;
+  }
+
+  .workload-operation-info {
+    align-items: flex-start;
+  }
+
+  .workload-operation-time {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+  }
+
+  .workload-time-breakdown {
+    gap: 9px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .workload-summary-card {
+    transition: none;
+  }
+}
+```

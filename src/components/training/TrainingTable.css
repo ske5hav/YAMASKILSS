@@ -1,0 +1,374 @@
+
+/* =====================================
+   TRAINING TABLE WRAPPER
+===================================== */
+
+.training-table-wrapper {
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* =====================================
+   TABLE HEADER
+===================================== */
+
+.training-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.training-table-header h3 {
+  margin: 0 0 5px;
+  color: #202020;
+  font-size: 17px;
+}
+
+.training-table-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 12px;
+}
+
+.training-table-total {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  color: #D71920;
+  background: #FFF0F0;
+  border: 1px solid #F5D0D0;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* =====================================
+   TABLE SCROLL
+===================================== */
+
+.training-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #D1D1D1 #F5F5F5;
+}
+
+.training-table {
+  width: 100%;
+  min-width: 1150px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* =====================================
+   TABLE HEAD
+===================================== */
+
+.training-table thead {
+  background: #F5F5F5;
+}
+
+.training-table th {
+  padding: 14px;
+  color: #555555;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* =====================================
+   TABLE BODY
+===================================== */
+
+.training-table td {
+  padding: 14px;
+  color: #444444;
+  font-size: 11px;
+  border-top: 1px solid #E5E5E5;
+  white-space: nowrap;
+}
+
+.training-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.training-table tbody tr:hover {
+  background: #FFF8F8;
+}
+
+/* =====================================
+   TRAINING ID
+===================================== */
+
+.training-table-id {
+  padding: 5px 8px;
+  color: #555555;
+  background: #F1F1F1;
+  border: 1px solid #E5E5E5;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* =====================================
+   PERSON / EMPLOYEE
+===================================== */
+
+.training-table-person {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.training-table-avatar {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D71920;
+  background: #FFF0F0;
+  border: 1px solid #F5D0D0;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.training-table-person strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #202020;
+  font-size: 11px;
+}
+
+.training-table-person span {
+  color: #777777;
+  font-size: 10px;
+}
+
+/* =====================================
+   OPERATION
+===================================== */
+
+.training-table-operation {
+  color: #404040;
+  font-weight: 600;
+}
+
+/* =====================================
+   TRAINER
+===================================== */
+
+.training-table-trainer {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #666666;
+}
+
+.training-table-trainer svg {
+  color: #15803D;
+}
+
+/* =====================================
+   TRAINING DATES
+===================================== */
+
+.training-table-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.training-table-date svg {
+  color: #D71920;
+}
+
+.training-table-date div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.training-table-date span {
+  color: #404040;
+}
+
+.training-table-date small {
+  color: #777777;
+  font-size: 10px;
+}
+
+/* =====================================
+   TRAINING PROGRESS
+===================================== */
+
+.training-table-progress {
+  width: 90px;
+}
+
+.training-progress-info {
+  margin-bottom: 6px;
+  color: #555555;
+  font-size: 10px;
+}
+
+.training-table-progress-track {
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+  background: #E5E5E5;
+  border-radius: 20px;
+}
+
+.training-table-progress-fill {
+  height: 100%;
+  background: #D71920;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* =====================================
+   TRAINING STATUS
+===================================== */
+
+.training-table-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.training-table-status.pending {
+  color: #B45309;
+  background: #FEF3C7;
+}
+
+.training-table-status.in-progress {
+  color: #0369A1;
+  background: #E0F2FE;
+}
+
+.training-table-status.completed {
+  color: #15803D;
+  background: #DCFCE7;
+}
+
+/* =====================================
+   TABLE ACTIONS
+===================================== */
+
+.training-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.training-table-action {
+  width: 29px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* View */
+
+.training-table-action.view {
+  color: #3478D4;
+  background: #EFF6FF;
+  border-color: #DBEAFE;
+}
+
+.training-table-action.view:hover {
+  background: #DBEAFE;
+}
+
+/* Edit */
+
+.training-table-action.edit {
+  color: #D71920;
+  background: #FFF0F0;
+  border-color: #F5D0D0;
+}
+
+.training-table-action.edit:hover {
+  background: #FEE2E2;
+}
+
+/* Delete */
+
+.training-table-action.delete {
+  color: #DC4444;
+  background: #FEF2F2;
+  border-color: #FECACA;
+}
+
+.training-table-action.delete:hover {
+  background: #FEE2E2;
+}
+
+/* =====================================
+   TABLE FOOTER
+===================================== */
+
+.training-table-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 20px;
+  color: #777777;
+  background: #F5F5F5;
+  border-top: 1px solid #E5E5E5;
+  font-size: 11px;
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+.training-table-action:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .training-table-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .training-table-footer {
+    flex-direction: column;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .training-table tbody tr,
+  .training-table-progress-fill,
+  .training-table-action {
+    transition: none;
+  }
+}

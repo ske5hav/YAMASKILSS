@@ -1,0 +1,109 @@
+
+/* =====================================
+   SKILL LEVEL BADGE
+===================================== */
+
+.skill-level-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: fit-content;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.skill-level-letter {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.skill-level-label {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.skill-level-score {
+  padding-left: 6px;
+  border-left: 1px solid currentColor;
+  font-size: 10px;
+}
+
+/* =====================================
+   NORMAL SIZE
+===================================== */
+
+.skill-level-badge.skill-level-normal {
+  min-height: 28px;
+  padding: 5px 9px;
+}
+
+/* =====================================
+   SMALL SIZE
+===================================== */
+
+.skill-level-badge.skill-level-small {
+  min-height: 23px;
+  padding: 3px 7px;
+  gap: 4px;
+}
+
+.skill-level-badge.skill-level-small .skill-level-letter {
+  font-size: 10px;
+}
+
+.skill-level-badge.skill-level-small .skill-level-label {
+  font-size: 9px;
+}
+
+/* =====================================
+   LARGE SIZE
+===================================== */
+
+.skill-level-badge.skill-level-large {
+  min-height: 36px;
+  padding: 7px 12px;
+  gap: 8px;
+  border-radius: 8px;
+}
+
+.skill-level-badge.skill-level-large .skill-level-letter {
+  font-size: 15px;
+}
+
+.skill-level-badge.skill-level-large .skill-level-label {
+  font-size: 12px;
+}
+
+/* =====================================
+   UNKNOWN LEVEL
+===================================== */
+
+.skill-level-badge.unknown {
+  color: #666666;
+  background: #F1F1F1;
+  border: 1px solid #E5E5E5;
+  padding: 6px 9px;
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+.skill-level-badge:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-level-badge {
+    transition: none;
+  }
+}

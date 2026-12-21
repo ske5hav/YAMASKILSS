@@ -1,0 +1,428 @@
+
+/* ================================
+   EMPLOYEES PAGE
+   YAMASKILL - BLACK RED WHITE
+   PREMIUM ANIMATED UI
+================================= */
+
+.employees-page {
+  width: calc(100% - 60px);
+  max-width: 1600px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 28px;
+  color: #202020;
+  animation: employeesPageEnter 0.55s ease both;
+}
+
+@keyframes employeesPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* PAGE HEADER */
+
+.employees-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+  animation: employeesHeaderEnter 0.6s ease both;
+}
+
+@keyframes employeesHeaderEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.employees-eyebrow {
+  display: inline-block;
+  color: #D71920;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.employees-header h1 {
+  margin: 8px 0;
+  color: #111111;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.employees-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ADD EMPLOYEE BUTTON */
+
+.employee-add-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  overflow: hidden;
+  padding: 12px 17px;
+  border: none;
+  border-radius: 7px;
+  background: #D71920;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.employee-add-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.55s ease;
+}
+
+.employee-add-btn:hover::before {
+  left: 150%;
+}
+
+.employee-add-btn:hover {
+  background: #A90F15;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(215, 25, 32, 0.22);
+}
+
+.employee-add-btn:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.employee-add-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.employee-add-btn:hover svg {
+  transform: rotate(90deg);
+}
+
+.employee-add-btn:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* STATISTICS */
+
+.employees-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.employee-stat-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  overflow: hidden;
+  padding: 21px;
+  border: 1px solid #E5E5E5;
+  border-radius: 10px;
+  background: #FFFFFF;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+  animation: employeeStatEnter 0.55s ease both;
+}
+
+.employee-stat-card:nth-child(1) {
+  animation-delay: 0.08s;
+}
+
+.employee-stat-card:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.employee-stat-card:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+@keyframes employeeStatEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.employee-stat-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: #D71920;
+  transition: width 0.35s ease;
+}
+
+.employee-stat-card:hover::after {
+  width: 100%;
+}
+
+.employee-stat-card:hover {
+  transform: translateY(-5px);
+  border-color: #D71920;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.employee-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: #FCEBEC;
+  color: #D71920;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.employee-stat-card:hover .employee-stat-icon {
+  transform: rotate(-7deg) scale(1.08);
+  background: #D71920;
+  color: #FFFFFF;
+}
+
+.employee-stat-card span {
+  color: #777777;
+  font-size: 12px;
+}
+
+.employee-stat-card h2 {
+  margin: 6px 0 0;
+  color: #111111;
+  font-size: 23px;
+  transition: color 0.25s ease;
+}
+
+.employee-stat-card:hover h2 {
+  color: #D71920;
+}
+
+/* CONTENT */
+
+.employees-content {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #E5E5E5;
+  border-radius: 11px;
+  background: #FFFFFF;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  animation: employeesContentEnter 0.65s ease both;
+  animation-delay: 0.15s;
+}
+
+@keyframes employeesContentEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.employees-content-header {
+  margin-bottom: 20px;
+}
+
+.employees-content-header h2 {
+  margin: 0 0 6px;
+  color: #111111;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.employees-content-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* FILTERS */
+
+.employees-filters {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  animation: employeeFiltersEnter 0.55s ease both;
+  animation-delay: 0.2s;
+}
+
+@keyframes employeeFiltersEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.employee-search-wrapper {
+  flex: 1;
+  max-width: 420px;
+  min-width: 0;
+}
+
+.employee-department-filter {
+  min-width: 190px;
+  padding: 11px 13px;
+  border: 1px solid #E5E5E5;
+  border-radius: 7px;
+  outline: none;
+  background: #FFFFFF;
+  color: #202020;
+  font-size: 12px;
+  cursor: pointer;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.employee-department-filter:hover {
+  border-color: #D71920;
+}
+
+.employee-department-filter:focus {
+  border-color: #D71920;
+  box-shadow: 0 0 0 3px rgba(215, 25, 32, 0.1);
+  transform: translateY(-2px);
+}
+
+.employee-department-filter option {
+  background: #FFFFFF;
+  color: #202020;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .employees-page {
+    width: calc(100% - 40px);
+  }
+
+  .employees-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .employees-page {
+    width: calc(100% - 24px);
+    padding: 16px;
+  }
+
+  .employees-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .employees-header h1 {
+    font-size: 23px;
+  }
+
+  .employee-add-btn {
+    width: 100%;
+  }
+
+  .employees-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .employees-content {
+    padding: 15px;
+  }
+
+  .employees-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .employee-search-wrapper {
+    max-width: none;
+    width: 100%;
+  }
+
+  .employee-department-filter {
+    width: 100%;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .employees-page,
+  .employees-header,
+  .employee-stat-card,
+  .employees-content,
+  .employees-filters {
+    animation: none;
+  }
+
+  .employee-add-btn,
+  .employee-stat-card,
+  .employee-stat-icon,
+  .employee-department-filter {
+    transition: none;
+  }
+
+  .employee-add-btn:hover,
+  .employee-stat-card:hover,
+  .employee-department-filter:focus {
+    transform: none;
+  }
+}

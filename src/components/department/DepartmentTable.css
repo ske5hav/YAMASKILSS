@@ -1,0 +1,165 @@
+
+.department-table-container {
+  width: 100%;
+  overflow-x: auto;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 10px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.department-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.department-table thead {
+  background: #F5F5F5;
+}
+
+.department-table th {
+  padding: 15px 18px;
+  color: #777777;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.department-table td {
+  padding: 15px 18px;
+  color: #404040;
+  font-size: 13px;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+.department-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.department-table tbody tr:hover {
+  background: #FAFAFA;
+}
+
+.department-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #202020;
+  font-weight: 600;
+}
+
+.department-table-icon {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 8px;
+}
+
+.department-count {
+  display: inline-flex;
+  min-width: 30px;
+  justify-content: center;
+  padding: 5px 9px;
+  color: #404040;
+  background: #F5F5F5;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.department-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.department-edit-btn,
+.department-delete-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #E5E5E5;
+  border-radius: 6px;
+  background: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.department-edit-btn {
+  color: #3478D4;
+}
+
+.department-edit-btn:hover:not(:disabled) {
+  background: #EFF6FF;
+  border-color: #3478D4;
+}
+
+.department-delete-btn {
+  color: #D71920;
+}
+
+.department-delete-btn:hover:not(:disabled) {
+  background: #FFF0F0;
+  border-color: #D71920;
+}
+
+.department-edit-btn:disabled,
+.department-delete-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.department-edit-btn:focus-visible,
+.department-delete-btn:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 2px;
+}
+
+.department-table-empty {
+  padding: 55px 20px;
+  text-align: center;
+  color: #777777;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 10px;
+}
+
+.department-table-empty svg {
+  color: #D71920;
+}
+
+.department-table-empty h3 {
+  margin: 12px 0 5px;
+  color: #202020;
+  font-size: 16px;
+}
+
+.department-table-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .department-table th,
+  .department-table td {
+    padding: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .department-edit-btn,
+  .department-delete-btn {
+    transition: none;
+  }
+}

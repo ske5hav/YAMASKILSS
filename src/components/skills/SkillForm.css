@@ -1,0 +1,289 @@
+
+/* =====================================
+   SKILL FORM
+===================================== */
+
+.skill-form {
+  width: 100%;
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+}
+
+/* =====================================
+   FORM HEADER
+===================================== */
+
+.skill-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.skill-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-form-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 9px;
+}
+
+.skill-form-header h3 {
+  margin: 0 0 5px;
+  color: #202020;
+  font-size: 17px;
+}
+
+.skill-form-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 12px;
+}
+
+.skill-form-close {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666666;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.skill-form-close:hover {
+  color: #D71920;
+  background: #FFF0F0;
+  border-color: #D71920;
+}
+
+/* =====================================
+   FORM GRID
+===================================== */
+
+.skill-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* =====================================
+   SKILL SCORE SECTION
+===================================== */
+
+.skill-score-section {
+  margin-top: 25px;
+  padding: 18px;
+  background: #F5F5F5;
+  border: 1px solid #E5E5E5;
+  border-radius: 9px;
+}
+
+.skill-score-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.skill-score-heading label {
+  color: #202020;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.skill-score-value {
+  color: #D71920;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.skill-score-slider {
+  width: 100%;
+  accent-color: #D71920;
+  cursor: pointer;
+}
+
+.skill-score-range {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  color: #777777;
+  font-size: 10px;
+}
+
+.skill-form-error {
+  display: block;
+  margin-top: 8px;
+  color: #D71920;
+  font-size: 11px;
+}
+
+/* =====================================
+   SKILL LEVEL PREVIEW
+===================================== */
+
+.skill-level-preview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+  padding: 17px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 9px;
+}
+
+.skill-preview-label {
+  color: #777777;
+  font-size: 11px;
+}
+
+.skill-level-preview h4 {
+  margin: 6px 0 0;
+  color: #202020;
+  font-size: 14px;
+}
+
+.skill-preview-badge {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* =====================================
+   ILUO LEVEL COLORS
+===================================== */
+
+.skill-preview-badge.level-i {
+  color: #B91C1C;
+  background: #FEE2E2;
+}
+
+.skill-preview-badge.level-l {
+  color: #B45309;
+  background: #FEF3C7;
+}
+
+.skill-preview-badge.level-u {
+  color: #0369A1;
+  background: #E0F2FE;
+}
+
+.skill-preview-badge.level-o {
+  color: #15803D;
+  background: #DCFCE7;
+}
+
+/* =====================================
+   FORM FOOTER
+===================================== */
+
+.skill-form-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #E5E5E5;
+}
+
+.skill-form-cancel,
+.skill-form-submit {
+  min-height: 40px;
+  padding: 0 20px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.skill-form-cancel {
+  color: #404040;
+  background: #FFFFFF;
+  border: 1px solid #D1D1D1;
+}
+
+.skill-form-cancel:hover {
+  background: #F5F5F5;
+  border-color: #A3A3A3;
+}
+
+.skill-form-submit {
+  color: #FFFFFF;
+  background: #D71920;
+  border: 1px solid #D71920;
+}
+
+.skill-form-submit:hover {
+  background: #A90F15;
+  border-color: #A90F15;
+}
+
+/* =====================================
+   KEYBOARD ACCESSIBILITY
+===================================== */
+
+.skill-form-close:focus-visible,
+.skill-form-cancel:focus-visible,
+.skill-form-submit:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .skill-form {
+    padding: 16px;
+  }
+
+  .skill-form-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .skill-form-footer {
+    flex-direction: column-reverse;
+  }
+
+  .skill-form-footer button {
+    width: 100%;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-form-close,
+  .skill-form-cancel,
+  .skill-form-submit {
+    transition: none;
+  }
+}

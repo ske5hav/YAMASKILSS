@@ -1,0 +1,874 @@
+/* =========================================
+   CERTIFICATE PREVIEW PAGE
+========================================= */
+
+.certificate-preview-page {
+  min-height: 100vh;
+  padding: 28px;
+  background: #F5F5F5;
+  color: #202020;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.certificate-preview-header {
+  max-width: 1250px;
+  margin: 0 auto 26px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 22px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.certificates-back-btn {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #202020;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.certificates-back-btn:hover {
+  background: #D71920;
+  color: #FFFFFF;
+  border-color: #D71920;
+}
+
+.certificate-preview-heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.certificate-preview-heading h1 {
+  margin: 0 0 5px;
+  color: #171717;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.certificate-preview-heading p {
+  margin: 0;
+  color: #777777;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.certificate-preview-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.certificate-preview-btn {
+  min-height: 40px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.certificate-preview-btn.secondary {
+  background: #FFFFFF;
+  color: #202020;
+  border-color: #DADADA;
+}
+
+.certificate-preview-btn.secondary:hover {
+  background: #F2F2F2;
+}
+
+.certificate-preview-btn.primary {
+  background: #D71920;
+  color: #FFFFFF;
+}
+
+.certificate-preview-btn.primary:hover {
+  background: #A90F15;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   CERTIFICATE PRINT AREA
+========================================= */
+
+.certificate-print-area {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 10px 0 25px;
+}
+
+.certificate-paper {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  aspect-ratio: 297 / 210;
+  padding: 15px;
+  background: #FFFDF7;
+  border: 1px solid #D6C9A9;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.certificate-paper::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 2px solid #D71920;
+  pointer-events: none;
+}
+
+.certificate-paper::after {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border: 1px solid #C7A65A;
+  pointer-events: none;
+}
+
+.certificate-paper-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 3.5% 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   COMPANY BRAND
+========================================= */
+
+.certificate-brand {
+  width: 100%;
+  text-align: center;
+}
+
+.certificate-brand-icon {
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D71920;
+  border: 1px solid #C7A65A;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+.certificate-brand h2 {
+  margin: 0;
+  color: #171717;
+  font-size: clamp(13px, 1.7vw, 22px);
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.certificate-brand p {
+  margin: 5px 0 0;
+  color: #777777;
+  font-size: clamp(7px, 0.8vw, 10px);
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   GOLD DIVIDER
+========================================= */
+
+.certificate-gold-divider {
+  width: 52%;
+  margin: 12px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #C7A65A;
+}
+
+.certificate-gold-divider span {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #C7A65A,
+    transparent
+  );
+}
+
+/* =========================================
+   CERTIFICATE TITLE
+========================================= */
+
+.certificate-main-title {
+  text-align: center;
+}
+
+.certificate-main-title > span {
+  color: #D71920;
+  font-size: clamp(7px, 0.75vw, 10px);
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.certificate-main-title h1 {
+  margin: 5px 0 7px;
+  color: #191919;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(21px, 3.1vw, 39px);
+  font-weight: 700;
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.certificate-main-title p {
+  margin: 0;
+  color: #777777;
+  font-size: clamp(8px, 0.9vw, 11px);
+  font-style: italic;
+}
+
+/* =========================================
+   EMPLOYEE DETAILS
+========================================= */
+
+.certificate-recipient {
+  width: 100%;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.certificate-recipient h2 {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  padding: 0 15px 7px;
+  border-bottom: 2px solid #C7A65A;
+  color: #D71920;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(19px, 2.7vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.certificate-recipient p {
+  margin: 6px 0 0;
+  color: #777777;
+  font-size: clamp(8px, 0.8vw, 10px);
+  font-weight: 600;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.certificate-description {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.certificate-description p {
+  margin: 3px 0;
+  color: #555555;
+  font-size: clamp(8px, 0.85vw, 11px);
+  line-height: 1.5;
+}
+
+.certificate-description h3 {
+  margin: 5px 0;
+  color: #202020;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(15px, 1.8vw, 22px);
+  font-weight: 800;
+}
+
+/* =========================================
+   TRAINING INFORMATION GRID
+========================================= */
+
+.certificate-detail-grid {
+  width: 78%;
+  margin: 14px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 25px;
+}
+
+.certificate-detail-grid > div {
+  min-width: 0;
+  padding: 7px 10px;
+  background: rgba(199, 166, 90, 0.07);
+  border-left: 2px solid #C7A65A;
+  text-align: left;
+}
+
+.certificate-detail-grid span {
+  display: block;
+  margin-bottom: 4px;
+  color: #888888;
+  font-size: clamp(6px, 0.65vw, 8px);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.certificate-detail-grid strong {
+  display: block;
+  color: #252525;
+  font-size: clamp(8px, 0.85vw, 11px);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   SIGNATURE AND SEAL
+========================================= */
+
+.certificate-footer {
+  width: 100%;
+  margin-top: auto;
+  padding: 12px 5% 0;
+  display: grid;
+  grid-template-columns: 1fr 100px 1fr;
+  align-items: end;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.certificate-signature {
+  text-align: center;
+}
+
+.certificate-signature-line {
+  width: 75%;
+  height: 1px;
+  margin: 0 auto 6px;
+  background: #777777;
+}
+
+.certificate-signature strong {
+  display: block;
+  color: #292929;
+  font-size: clamp(8px, 0.85vw, 11px);
+  font-weight: 800;
+}
+
+.certificate-signature span {
+  display: block;
+  margin-top: 3px;
+  color: #888888;
+  font-size: clamp(6px, 0.65vw, 8px);
+  letter-spacing: 1px;
+}
+
+.certificate-seal {
+  width: 78px;
+  height: 78px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #C7A65A;
+  border-radius: 50%;
+  background: #FFFDF7;
+}
+
+.certificate-seal-inner {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed #D71920;
+  border-radius: 50%;
+  color: #D71920;
+}
+
+.certificate-seal-inner strong {
+  margin-top: 2px;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.certificate-seal-inner span {
+  margin-top: 2px;
+  color: #777777;
+  font-size: 6px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================
+   CERTIFICATE BOTTOM META
+========================================= */
+
+.certificate-bottom-meta {
+  width: 100%;
+  margin-top: 9px;
+  padding-top: 7px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #D9CDAF;
+  color: #777777;
+  font-size: clamp(7px, 0.7vw, 9px);
+  font-weight: 600;
+}
+
+/* =========================================
+   PREVIEW NOTE
+========================================= */
+
+.certificate-preview-note {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px;
+  color: #666666;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =========================================
+   CERTIFICATE NOT FOUND
+========================================= */
+
+.certificate-not-found {
+  min-height: 70vh;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #D71920;
+}
+
+.certificate-not-found h2 {
+  margin: 15px 0 7px;
+  color: #202020;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.certificate-not-found p {
+  margin: 0 0 20px;
+  color: #777777;
+  font-size: 14px;
+}
+
+.certificates-primary-btn {
+  min-height: 42px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 7px;
+  background: #D71920;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.certificates-primary-btn:hover {
+  background: #A90F15;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .certificate-preview-page {
+    padding: 15px;
+  }
+
+  .certificate-preview-header {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .certificate-preview-heading h1 {
+    font-size: 17px;
+  }
+
+  .certificate-preview-actions {
+    width: 100%;
+  }
+
+  .certificate-preview-btn {
+    flex: 1;
+    padding: 0 10px;
+  }
+
+  .certificate-paper {
+    min-height: 600px;
+    aspect-ratio: auto;
+    padding: 12px;
+  }
+
+  .certificate-paper-inner {
+    min-height: 570px;
+    padding: 35px 25px;
+  }
+
+  .certificate-brand h2 {
+    font-size: 17px;
+  }
+
+  .certificate-main-title h1 {
+    font-size: 27px;
+  }
+
+  .certificate-recipient h2 {
+    font-size: 25px;
+  }
+
+  .certificate-description h3 {
+    font-size: 19px;
+  }
+
+  .certificate-detail-grid {
+    width: 90%;
+    gap: 8px;
+  }
+
+  .certificate-detail-grid strong {
+    font-size: 10px;
+  }
+
+  .certificate-footer {
+    grid-template-columns: 1fr 75px 1fr;
+    gap: 8px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .certificate-seal {
+    width: 68px;
+    height: 68px;
+  }
+
+  .certificate-seal-inner {
+    width: 56px;
+    height: 56px;
+  }
+}
+
+@media (max-width: 480px) {
+  .certificate-preview-page {
+    padding: 10px;
+  }
+
+  .certificate-preview-header {
+    padding: 12px;
+  }
+
+  .certificate-preview-actions {
+    flex-direction: column;
+  }
+
+  .certificate-preview-btn {
+    width: 100%;
+    flex: none;
+  }
+
+  .certificate-paper {
+    min-height: 650px;
+  }
+
+  .certificate-paper-inner {
+    min-height: 620px;
+    padding: 30px 15px;
+  }
+
+  .certificate-brand h2 {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .certificate-brand p {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .certificate-main-title h1 {
+    font-size: 22px;
+  }
+
+  .certificate-recipient h2 {
+    font-size: 21px;
+  }
+
+  .certificate-detail-grid {
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+
+  .certificate-detail-grid > div {
+    padding: 7px;
+  }
+
+  .certificate-footer {
+    grid-template-columns: 1fr 65px 1fr;
+    gap: 5px;
+  }
+
+  .certificate-seal {
+    width: 60px;
+    height: 60px;
+  }
+
+  .certificate-seal-inner {
+    width: 50px;
+    height: 50px;
+  }
+
+  .certificate-signature strong {
+    font-size: 8px;
+  }
+
+  .certificate-bottom-meta {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+/* =========================================
+   PRINT SETTINGS
+========================================= */
+
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
+@media print {
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .certificate-preview-page {
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .certificate-print-area {
+    display: block;
+    width: 297mm;
+    height: 210mm;
+    margin: 0;
+    padding: 0;
+  }
+
+  .certificate-paper {
+    width: 297mm;
+    height: 210mm;
+    max-width: none;
+    aspect-ratio: auto;
+    margin: 0;
+    padding: 15px;
+    border: none;
+    box-shadow: none;
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  .certificate-paper-inner {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* =================================
+   BHUWAN SAMPLE SIGNATURE
+================================= */
+
+.certificate-signature {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+.certificate-signature-mark {
+  color: #D71920;
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-size: 32px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1;
+  min-height: 35px;
+  margin-bottom: 3px;
+  transform: rotate(-7deg);
+}
+
+.certificate-signature-line {
+  width: 85%;
+  border-top: 1px solid #555;
+  margin-bottom: 7px;
+}
+
+.certificate-signature strong {
+  font-size: 12px;
+  color: #202020;
+  font-weight: 700;
+}
+
+.certificate-signature span {
+  font-size: 9px;
+  color: #777;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+/* =================================
+   ARYAN APPARELS ROUND STAMP
+================================= */
+
+.certificate-company-stamp {
+  width: 100px;
+  height: 100px;
+  min-width: 100px;
+  border: 2px solid #D71920;
+  border-radius: 50%;
+  color: #D71920;
+  background: rgba(215, 25, 32, 0.035);
+  transform: rotate(-12deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+.certificate-company-stamp .certificate-seal-inner {
+  width: 100%;
+  height: 100%;
+  border: 1px dashed #D71920;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: #D71920;
+  text-align: center;
+  padding: 5px;
+}
+
+.stamp-company-name {
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+}
+
+.certificate-company-stamp strong {
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+}
+
+.stamp-sample-text {
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  border-top: 1px solid #D71920;
+  padding-top: 2px;
+}
+
+/* =================================
+   PRINT SUPPORT
+================================= */
+
+@media print {
+  .certificate-company-stamp {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .certificate-signature-mark {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+  .certificate-company-stamp {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+  }
+
+  .stamp-company-name {
+    font-size: 6px;
+  }
+
+  .certificate-company-stamp strong,
+  .stamp-sample-text {
+    font-size: 5px;
+  }
+
+  .certificate-signature-mark {
+    font-size: 25px;
+  }
+
+  .certificate-signature strong {
+    font-size: 10px;
+  }
+}

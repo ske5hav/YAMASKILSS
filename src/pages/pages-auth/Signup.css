@@ -1,0 +1,57 @@
+```css
+/* =================================
+   PASSWORD STRENGTH METER
+================================= */
+
+.meter {
+  display: flex;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.meter i {
+  flex: 1;
+  height: 4px;
+
+  border-radius: 4px;
+  background: #e5e5e5;
+
+  transition: background 0.3s ease;
+}
+
+/* STRENGTH LEVELS */
+
+.meter i.s1 {
+  background: #d71920;
+}
+
+.meter i.s2 {
+  background: #f59e0b;
+}
+
+.meter i.s3 {
+  background: #777777;
+}
+
+.meter i.s4 {
+  background: #16a36a;
+}
+
+/* =================================
+   AUTH FORM CHECKBOX
+================================= */
+
+.auth-form .check {
+  margin: 4px 0 14px;
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .meter i {
+    transition: none;
+  }
+}
+```

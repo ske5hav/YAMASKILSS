@@ -1,0 +1,653 @@
+
+/* =========================================
+   YAMASKILL - PRODUCTION SKILLS MATRIX
+   PREMIUM BLACK + RED + WHITE THEME
+========================================= */
+
+.skills-matrix-page {
+  width: 100%;
+  max-width: 1700px;
+  margin: 0 auto;
+  padding: 30px clamp(16px, 3.5vw, 55px) 55px;
+  min-width: 0;
+  color: #202020;
+  box-sizing: border-box;
+}
+
+.skills-matrix-page *,
+.skills-matrix-page *::before,
+.skills-matrix-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.skills-matrix-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 26px;
+}
+
+.skills-matrix-header > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.skills-matrix-eyebrow {
+  display: inline-block;
+  color: #D71920;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 9px;
+}
+
+.skills-matrix-header h1 {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0;
+  color: #111111;
+  font-size: clamp(24px, 2.8vw, 34px);
+  line-height: 1.3;
+  font-weight: 800;
+}
+
+.skills-matrix-header h1 svg {
+  flex-shrink: 0;
+  color: #D71920;
+}
+
+.skills-matrix-header p {
+  max-width: 760px;
+  margin: 10px 0 0;
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ADD ASSESSMENT BUTTON */
+
+.skills-matrix-add-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  padding: 12px 19px;
+  border: 1px solid #D71920;
+  border-radius: 10px;
+  background: #D71920;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(215, 25, 32, 0.16);
+  transition: all 0.25s ease;
+}
+
+.skills-matrix-add-btn:hover {
+  background: #A90F15;
+  border-color: #A90F15;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(215, 25, 32, 0.25);
+}
+
+.skills-matrix-add-btn:active {
+  transform: scale(0.97);
+}
+
+/* =========================================
+   SUMMARY STATISTICS
+========================================= */
+
+.skills-matrix-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 22px;
+}
+
+.skills-matrix-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 21px 18px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 13px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.035);
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.skills-matrix-stat-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(215, 25, 32, 0.35);
+  box-shadow: 0 9px 24px rgba(0, 0, 0, 0.08);
+}
+
+.skills-matrix-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.skills-matrix-stat-icon.gold {
+  background: #FFF2E0;
+  color: #C58B22;
+}
+
+.skills-matrix-stat-icon.blue {
+  background: #EAF1FF;
+  color: #3478D4;
+}
+
+.skills-matrix-stat-icon.green {
+  background: #E6F8EF;
+  color: #16A36A;
+}
+
+.skills-matrix-stat-icon.red {
+  background: #FEECEC;
+  color: #D71920;
+}
+
+.skills-matrix-stat-card > div:last-child {
+  min-width: 0;
+}
+
+.skills-matrix-stat-card span {
+  display: block;
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.skills-matrix-stat-card h2 {
+  margin: 5px 0 0;
+  color: #111111;
+  font-size: clamp(23px, 2.2vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.skills-matrix-stat-card small {
+  display: block;
+  margin-top: 4px;
+  color: #999999;
+  font-size: 11px;
+}
+
+/* =========================================
+   ASSESSMENT COVERAGE
+========================================= */
+
+.skills-matrix-coverage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 23px 25px;
+  margin-bottom: 22px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 13px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.035);
+}
+
+.skills-matrix-coverage-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.skills-matrix-coverage-info > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skills-matrix-coverage-info svg {
+  color: #D71920;
+  flex-shrink: 0;
+}
+
+.skills-matrix-coverage-info h3 {
+  margin: 0;
+  color: #111111;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.skills-matrix-coverage-info p {
+  margin: 8px 0 0;
+  color: #777777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.skills-matrix-coverage-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 38%;
+  min-width: 180px;
+}
+
+.skills-matrix-progress-track {
+  flex: 1;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #F0F0F0;
+}
+
+.skills-matrix-progress-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #A90F15, #D71920);
+  transition: width 0.7s ease;
+}
+
+.skills-matrix-coverage-progress strong {
+  min-width: 42px;
+  color: #D71920;
+  font-size: 19px;
+  font-weight: 800;
+  text-align: right;
+}
+
+/* =========================================
+   DISTRIBUTION & TABLE SECTIONS
+========================================= */
+
+.skills-matrix-distribution-section,
+.skills-matrix-table-section {
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 22px;
+  padding: 23px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 13px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.035);
+}
+
+.skills-matrix-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.skills-matrix-section-heading > div {
+  min-width: 0;
+}
+
+.skills-matrix-section-heading h3 {
+  margin: 0;
+  color: #111111;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.skills-matrix-section-heading p {
+  margin: 7px 0 0;
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.skills-matrix-section-heading > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 12px;
+  border: 1px solid #F2D4D5;
+  border-radius: 99px;
+  background: #FFF3F3;
+  color: #D71920;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* =========================================
+   TABLE TOOLBAR
+========================================= */
+
+.skills-matrix-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.5fr) repeat(2, minmax(190px, 1fr));
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 19px;
+}
+
+.skills-matrix-search {
+  width: 100%;
+  min-width: 0;
+}
+
+.skills-matrix-toolbar select {
+  width: 100%;
+  min-width: 0;
+  height: 43px;
+  padding: 0 13px;
+  border: 1px solid #E5E5E5;
+  border-radius: 9px;
+  outline: none;
+  background: #FFFFFF;
+  color: #333333;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.skills-matrix-toolbar select:focus {
+  border-color: #D71920;
+  box-shadow: 0 0 0 3px rgba(215, 25, 32, 0.1);
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.skills-matrix-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  padding: 35px 20px;
+  border: 1px dashed #E5E5E5;
+  border-radius: 12px;
+  background: #FAFAFA;
+  text-align: center;
+}
+
+.skills-matrix-empty svg {
+  color: #D71920;
+  margin-bottom: 12px;
+}
+
+.skills-matrix-empty h3 {
+  margin: 0;
+  color: #111111;
+  font-size: 17px;
+}
+
+.skills-matrix-empty p {
+  max-width: 400px;
+  margin: 8px 0 0;
+  color: #777777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.skills-matrix-page button:focus-visible,
+.skills-matrix-page select:focus-visible,
+.skills-matrix-page input:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1600px) {
+  .skills-matrix-stats {
+    gap: 22px;
+  }
+
+  .skills-matrix-stat-card {
+    padding: 25px 22px;
+  }
+
+  .skills-matrix-coverage,
+  .skills-matrix-distribution-section,
+  .skills-matrix-table-section {
+    padding: 28px;
+  }
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .skills-matrix-page {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .skills-matrix-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skills-matrix-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skills-matrix-search {
+    grid-column: 1 / -1;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .skills-matrix-page {
+    padding: 23px 18px 40px;
+  }
+
+  .skills-matrix-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .skills-matrix-add-btn {
+    width: 100%;
+  }
+
+  .skills-matrix-coverage {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .skills-matrix-coverage-progress {
+    width: 100%;
+  }
+
+  .skills-matrix-distribution-section,
+  .skills-matrix-table-section {
+    padding: 19px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .skills-matrix-page {
+    padding: 19px 13px 32px;
+  }
+
+  .skills-matrix-header h1 {
+    align-items: flex-start;
+    font-size: 23px;
+  }
+
+  .skills-matrix-header h1 svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .skills-matrix-header p {
+    font-size: 12px;
+  }
+
+  .skills-matrix-eyebrow {
+    font-size: 10px;
+  }
+
+  .skills-matrix-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .skills-matrix-stat-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 11px;
+    padding: 15px 12px;
+  }
+
+  .skills-matrix-stat-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .skills-matrix-stat-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .skills-matrix-stat-card span {
+    font-size: 11px;
+  }
+
+  .skills-matrix-stat-card h2 {
+    font-size: 23px;
+  }
+
+  .skills-matrix-coverage {
+    padding: 17px 15px;
+  }
+
+  .skills-matrix-coverage-info h3 {
+    font-size: 14px;
+  }
+
+  .skills-matrix-coverage-info p {
+    font-size: 12px;
+  }
+
+  .skills-matrix-coverage-progress {
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .skills-matrix-distribution-section,
+  .skills-matrix-table-section {
+    padding: 16px 12px;
+    border-radius: 11px;
+  }
+
+  .skills-matrix-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .skills-matrix-section-heading h3 {
+    font-size: 15px;
+  }
+
+  .skills-matrix-section-heading p {
+    font-size: 11px;
+  }
+
+  .skills-matrix-toolbar {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .skills-matrix-search {
+    grid-column: auto;
+  }
+
+  .skills-matrix-toolbar select {
+    height: 42px;
+  }
+
+  .skills-matrix-empty {
+    min-height: 200px;
+    padding: 25px 14px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .skills-matrix-page {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .skills-matrix-header h1 {
+    font-size: 21px;
+  }
+
+  .skills-matrix-stat-card {
+    padding: 12px 10px;
+  }
+
+  .skills-matrix-stat-card h2 {
+    font-size: 21px;
+  }
+
+  .skills-matrix-stat-card span {
+    font-size: 10px;
+  }
+
+  .skills-matrix-coverage-info h3 {
+    font-size: 13px;
+  }
+
+  .skills-matrix-distribution-section,
+  .skills-matrix-table-section {
+    padding: 13px 10px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .skills-matrix-page *,
+  .skills-matrix-page *::before,
+  .skills-matrix-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+

@@ -1,0 +1,412 @@
+
+
+/* =====================================
+   YAMASKILL - SKILLS MATRIX
+   BLACK + RED + WHITE
+===================================== */
+
+.wrap.mx {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 30px clamp(16px, 4vw, 60px) 50px;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.wrap.mx *,
+.wrap.mx *::before,
+.wrap.mx *::after {
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.mx-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.mx-head > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.mx-head h1 {
+  margin: 0;
+  color: #111111;
+  font-size: clamp(23px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.mx-head p {
+  margin: 8px 0 0;
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 700px;
+}
+
+.mx-head .btn {
+  flex-shrink: 0;
+}
+
+/* TOOLS */
+
+.mx-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 24px 0 14px;
+  min-width: 0;
+}
+
+/* DEPARTMENT CHIPS */
+
+.chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.chip {
+  flex-shrink: 0;
+  border: 1px solid #E5E5E5;
+  background: #FFFFFF;
+  padding: 9px 16px;
+  border-radius: 99px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all .2s ease;
+  color: #202020;
+  white-space: nowrap;
+}
+
+.chip:hover {
+  border-color: #D71920;
+  color: #D71920;
+  transform: translateY(-2px);
+}
+
+.chip.on {
+  background: #111111;
+  color: #FFFFFF;
+  border-color: #111111;
+}
+
+/* SEARCH */
+
+.mx-search {
+  width: 260px;
+  max-width: 100%;
+  min-width: 0;
+  margin-top: 0 !important;
+}
+
+/* ILUO LEGEND */
+
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #777777;
+  margin-bottom: 14px;
+}
+
+.legend-row span {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.legend-row b {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 24px;
+  border-radius: 7px;
+  margin-right: 6px;
+  font-size: 12px;
+}
+
+.legend-row b.blank {
+  background: #F5F5F5;
+  color: #777777;
+}
+
+/* TABLE */
+
+.table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+  background: #FFFFFF;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #D71920 #F5F5F5;
+}
+
+.mx-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+
+.mx-table th,
+.mx-table td {
+  text-align: center;
+  white-space: nowrap;
+  padding: 12px;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.mx-table th {
+  background: #F5F5F5;
+  color: #111111;
+  font-weight: 700;
+}
+
+.mx-table th:first-child,
+.mx-table td:first-child {
+  text-align: left;
+  position: sticky;
+  left: 0;
+  background: #FFFFFF;
+  z-index: 2;
+  min-width: 175px;
+}
+
+.mx-table thead th:first-child {
+  background: #F5F5F5;
+  z-index: 3;
+}
+
+.mx-table td:first-child small {
+  display: block;
+  color: #777777;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+/* SKILL BUTTON */
+
+.cell {
+  width: 42px;
+  height: 34px;
+  border: 0;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #F5F5F5;
+  color: #777777;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.cell:hover {
+  transform: scale(1.12);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .12);
+}
+
+/* FOOTER */
+
+.mx-table tfoot td {
+  font-weight: 700;
+  background: #F5F5F5;
+}
+
+.mx-table tfoot td:first-child {
+  background: #F5F5F5;
+}
+
+.gap {
+  color: #D71920;
+}
+
+.okc {
+  color: #15803D;
+}
+
+.empty {
+  text-align: center !important;
+  color: #777777;
+  padding: 26px !important;
+}
+
+/* ACCESSIBILITY */
+
+.wrap.mx button:focus-visible,
+.wrap.mx input:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* LARGE DESKTOP */
+
+@media (min-width: 1600px) {
+  .wrap.mx {
+    padding-left: 65px;
+    padding-right: 65px;
+  }
+
+  .mx-table th,
+  .mx-table td {
+    padding: 14px 16px;
+  }
+}
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+  .wrap.mx {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .wrap.mx {
+    padding: 24px 22px 40px;
+  }
+
+  .mx-tools {
+    align-items: flex-start;
+  }
+
+  .mx-search {
+    width: 100%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .wrap.mx {
+    padding: 20px 14px 35px;
+  }
+
+  .mx-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mx-head h1 {
+    font-size: 24px;
+  }
+
+  .mx-head p {
+    font-size: 13px;
+  }
+
+  .mx-head .btn {
+    align-self: flex-start;
+  }
+
+  .mx-tools {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin: 20px 0 14px;
+  }
+
+  .chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 3px 2px 9px;
+    scrollbar-width: thin;
+    scrollbar-color: #D71920 #F5F5F5;
+  }
+
+  .chip {
+    padding: 8px 13px;
+    font-size: 12px;
+  }
+
+  .mx-search {
+    width: 100%;
+  }
+
+  .legend-row {
+    gap: 10px;
+    font-size: 11px;
+  }
+
+  .mx-table {
+    min-width: 700px;
+  }
+
+  .mx-table th,
+  .mx-table td {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .mx-table th:first-child,
+  .mx-table td:first-child {
+    min-width: 145px;
+  }
+
+  .cell {
+    width: 36px;
+    height: 31px;
+    font-size: 11px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .wrap.mx {
+    padding: 18px 11px 30px;
+  }
+
+  .mx-head h1 {
+    font-size: 21px;
+  }
+
+  .mx-head .btn {
+    width: 100%;
+  }
+
+  .chip {
+    padding: 7px 11px;
+    font-size: 11px;
+  }
+
+  .mx-table {
+    min-width: 650px;
+  }
+
+  .cell {
+    width: 33px;
+    height: 29px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .wrap.mx *,
+  .wrap.mx *::before,
+  .wrap.mx *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

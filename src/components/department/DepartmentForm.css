@@ -1,0 +1,123 @@
+
+.department-form {
+  width: calc(100% - 60px);
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+.department-form-header {
+  margin-bottom: 24px;
+}
+
+.department-form-header h3 {
+  margin: 0 0 6px;
+  color: #111111;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.department-form-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 13px;
+}
+
+.department-form-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.department-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid #E5E5E5;
+}
+
+.department-cancel-btn,
+.department-submit-btn {
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.department-cancel-btn {
+  color: #404040;
+  background: #FFFFFF;
+  border: 1px solid #D1D1D1;
+}
+
+.department-cancel-btn:hover:not(:disabled) {
+  background: #F5F5F5;
+  border-color: #999999;
+}
+
+.department-submit-btn {
+  color: #FFFFFF;
+  background: #D71920;
+  border: 1px solid #D71920;
+  box-shadow: 0 4px 12px rgba(215, 25, 32, 0.16);
+}
+
+.department-submit-btn:hover:not(:disabled) {
+  background: #A90F15;
+  border-color: #A90F15;
+  transform: translateY(-1px);
+}
+
+.department-cancel-btn:disabled,
+.department-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.department-cancel-btn:focus-visible,
+.department-submit-btn:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .department-form {
+    width: calc(100% - 40px);
+  }
+}
+
+@media (max-width: 600px) {
+  .department-form {
+    width: calc(100% - 24px);
+    padding: 16px;
+  }
+
+  .department-form-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .department-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .department-form-actions button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .department-cancel-btn,
+  .department-submit-btn {
+    transition: none;
+  }
+}

@@ -1,0 +1,74 @@
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+  background: #111111;
+  color: #c7c7c7;
+  margin-top: auto;
+
+  border-top: 3px solid #d71920;
+  box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* =================================
+   FOOTER INNER
+================================= */
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 12px;
+  flex-wrap: wrap;
+
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+/* FOOTER STRONG TEXT */
+
+.footer-inner strong {
+  color: #ffffff;
+  font-weight: 700;
+
+  transition: color 0.25s ease;
+}
+
+.footer-inner strong:hover {
+  color: #d71920;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 576px) {
+  .footer-inner {
+    padding: 18px 15px;
+
+    justify-content: center;
+    text-align: center;
+
+    gap: 8px;
+    font-size: 0.8rem;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer,
+  .footer * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

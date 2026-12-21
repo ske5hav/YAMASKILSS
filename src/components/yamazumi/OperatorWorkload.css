@@ -1,0 +1,341 @@
+
+/* ================================
+   OPERATOR WORKLOAD
+================================ */
+
+.operator-workload {
+  width: 100%;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  color: #202020;
+}
+
+/* Header */
+
+.operator-workload-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.operator-workload-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 6px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.operator-workload-header h2 svg {
+  color: #d71920;
+}
+
+.operator-workload-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 13px;
+}
+
+.operator-workload-total {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border-radius: 7px;
+  background: #fff1f1;
+  color: #d71920;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Summary */
+
+.operator-workload-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.operator-summary-card {
+  padding: 17px;
+  border: 1px solid #e5e5e5;
+  border-radius: 9px;
+  background: #fafafa;
+}
+
+.operator-summary-card span {
+  display: block;
+  margin-bottom: 9px;
+  color: #777777;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.operator-summary-card h3 {
+  margin: 0;
+  color: #111111;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+/* Table */
+
+.operator-workload-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e5e5e5;
+  border-radius: 9px;
+}
+
+.operator-workload-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.operator-workload-table th {
+  padding: 14px 13px;
+  background: #191919;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.operator-workload-table td {
+  padding: 14px 13px;
+  border-bottom: 1px solid #eeeeee;
+  color: #333333;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.operator-workload-table tbody tr:hover {
+  background: #fffafa;
+}
+
+.operator-workload-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Operator */
+
+.operator-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.operator-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #fff0f0;
+  color: #d71920;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.operator-name-cell strong {
+  display: block;
+  color: #202020;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.operator-name-cell small {
+  display: block;
+  margin-top: 3px;
+  color: #888888;
+  font-size: 10px;
+}
+
+/* Operation */
+
+.operator-operation-name {
+  color: #333333;
+  font-weight: 600;
+}
+
+/* ILUO */
+
+.operator-iluo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* Time */
+
+.operator-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #555555;
+  font-weight: 600;
+}
+
+/* Workload Progress */
+
+.operator-workload-progress {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 120px;
+}
+
+.operator-progress-track {
+  width: 85px;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #eeeeee;
+}
+
+.operator-progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.operator-progress-fill.balanced {
+  background: #16a36a;
+}
+
+.operator-progress-fill.underloaded {
+  background: #3478d4;
+}
+
+.operator-progress-fill.overloaded {
+  background: #d71920;
+}
+
+.operator-workload-progress strong {
+  color: #333333;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Status */
+
+.operator-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.operator-status.balanced {
+  background: #e8f7ef;
+  color: #16834f;
+}
+
+.operator-status.underloaded {
+  background: #eaf2ff;
+  color: #2865b2;
+}
+
+.operator-status.overloaded {
+  background: #fff0f0;
+  color: #d71920;
+}
+
+.operator-status.unassigned {
+  background: #eeeeee;
+  color: #666666;
+}
+
+/* Empty */
+
+.operator-empty {
+  padding: 35px !important;
+  text-align: center;
+  color: #888888 !important;
+}
+
+/* Information */
+
+.operator-workload-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 17px;
+  padding: 13px;
+  border: 1px solid #f0dada;
+  border-radius: 7px;
+  background: #fffafa;
+  color: #a90f15;
+}
+
+.operator-workload-info svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.operator-workload-info p {
+  margin: 0;
+  color: #666666;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .operator-workload {
+    padding: 15px;
+  }
+
+  .operator-workload-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .operator-workload-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .operator-summary-card {
+    padding: 13px;
+  }
+
+  .operator-summary-card h3 {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 420px) {
+  .operator-workload-summary {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .operator-workload-header h2 {
+    font-size: 16px;
+  }
+
+  .operator-workload-total {
+    font-size: 11px;
+  }
+}

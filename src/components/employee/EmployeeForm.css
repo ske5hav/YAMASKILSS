@@ -1,0 +1,233 @@
+
+/* =====================================
+   EMPLOYEE FORM - MAIN CONTAINER
+===================================== */
+
+.employee-form {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--line, #E5E5E5);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.employee-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.employee-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.employee-form-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 9px;
+}
+
+.employee-form-header h3 {
+  margin: 0 0 5px;
+  color: #111111;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.employee-form-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =====================================
+   CLOSE BUTTON
+===================================== */
+
+.employee-form-close {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid #E5E5E5;
+  border-radius: 7px;
+  color: #666666;
+  background: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.employee-form-close:hover:not(:disabled) {
+  color: #D71920;
+  background: #FFF0F0;
+  border-color: #D71920;
+}
+
+/* =====================================
+   FORM FIELDS
+===================================== */
+
+.employee-form-fields {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.employee-form-fields:disabled {
+  opacity: 0.7;
+}
+
+.employee-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.employee-form-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #E5E5E5;
+}
+
+/* =====================================
+   FOOTER BUTTONS
+===================================== */
+
+.employee-form-cancel,
+.employee-form-submit {
+  min-height: 40px;
+  padding: 0 20px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.employee-form-cancel {
+  color: #404040;
+  background: #FFFFFF;
+  border: 1px solid #D1D1D1;
+}
+
+.employee-form-cancel:hover:not(:disabled) {
+  background: #F5F5F5;
+  border-color: #999999;
+}
+
+.employee-form-submit {
+  color: #FFFFFF;
+  background: #D71920;
+  border: 1px solid #D71920;
+  box-shadow: 0 4px 12px rgba(215, 25, 32, 0.16);
+}
+
+.employee-form-submit:hover:not(:disabled) {
+  background: #A90F15;
+  border-color: #A90F15;
+  transform: translateY(-1px);
+}
+
+/* =====================================
+   FOCUS ACCESSIBILITY
+===================================== */
+
+.employee-form button:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   DISABLED STATES
+===================================== */
+
+.employee-form button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 650px) {
+  .employee-form {
+    padding: 16px;
+  }
+
+  .employee-form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .employee-form-footer {
+    flex-direction: column-reverse;
+  }
+
+  .employee-form-footer button {
+    width: 100%;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+  .employee-form-header h3 {
+    font-size: 16px;
+  }
+
+  .employee-form-header p {
+    font-size: 11px;
+  }
+
+  .employee-form-heading {
+    gap: 9px;
+  }
+
+  .employee-form-icon {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .employee-form button {
+    transition: none;
+  }
+}

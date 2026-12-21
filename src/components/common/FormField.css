@@ -1,0 +1,133 @@
+```css
+/* =================================
+   FORM FIELD
+================================= */
+
+.form-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+/* =================================
+   FORM LABEL
+================================= */
+
+.form-field-label {
+  color: #171717;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* REQUIRED STAR */
+
+.required-star {
+  margin-left: 4px;
+  color: #dc2626;
+}
+
+/* =================================
+   FORM CONTROL
+================================= */
+
+.form-field-control {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+  color: #202020;
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 7px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+/* PLACEHOLDER */
+
+.form-field-control::placeholder {
+  color: #999999;
+}
+
+/* INPUT FOCUS */
+
+.form-field-control:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.10);
+}
+
+/* DISABLED INPUT */
+
+.form-field-control:disabled {
+  background: #f3f3f3;
+  color: #929292;
+  cursor: not-allowed;
+}
+
+/* =================================
+   ERROR STATE
+================================= */
+
+.form-field-control.has-error {
+  border-color: #dc2626;
+}
+
+.form-field-control.has-error:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.10);
+}
+
+/* =================================
+   TEXTAREA
+================================= */
+
+.form-field-textarea {
+  min-height: 100px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+/* =================================
+   HINT TEXT
+================================= */
+
+.form-field-hint {
+  color: #888888;
+  font-size: 11px;
+}
+
+/* =================================
+   ERROR MESSAGE
+================================= */
+
+.form-field-error {
+  color: #dc2626;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 480px) {
+  .form-field-control {
+    min-height: 42px;
+    font-size: 13px;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .form-field-control {
+    transition: none;
+  }
+}
+```

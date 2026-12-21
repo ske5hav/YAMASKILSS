@@ -1,0 +1,411 @@
+
+/* =====================================
+   EMPLOYEE DETAILS - MAIN CONTAINER
+===================================== */
+
+.employee-details {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid var(--line, #E5E5E5);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.employee-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.employee-profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.employee-avatar {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #FFF0F0;
+  color: #D71920;
+  border-radius: 12px;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.employee-profile h2 {
+  margin: 0 0 5px;
+  color: #111111;
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+
+.employee-profile p {
+  margin: 0;
+  color: #777777;
+  font-size: 12px;
+}
+
+/* =====================================
+   CLOSE BUTTON
+===================================== */
+
+.employee-details-close {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border: 1px solid #E5E5E5;
+  border-radius: 7px;
+  background: #FFFFFF;
+  color: #666666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.employee-details-close:hover {
+  color: #D71920;
+  background: #FFF0F0;
+  border-color: #D71920;
+}
+
+.employee-details-close:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   SECTIONS
+===================================== */
+
+.employee-details-section {
+  padding: 23px 0;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.employee-details-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.employee-details-section h3 {
+  margin: 0 0 18px;
+  color: #111111;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* =====================================
+   PERSONAL & JOB INFORMATION
+===================================== */
+
+.employee-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.employee-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.employee-info-item svg {
+  flex-shrink: 0;
+  color: #D71920;
+  margin-top: 2px;
+}
+
+.employee-info-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.employee-info-item span {
+  color: #777777;
+  font-size: 11px;
+}
+
+.employee-info-item strong {
+  color: #202020;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   SKILL SUMMARY
+===================================== */
+
+.employee-skill-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.employee-skill-coverage {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.employee-skill-coverage > span {
+  color: #777777;
+  font-size: 12px;
+}
+
+.employee-skill-coverage > strong {
+  color: #111111;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+/* =====================================
+   COVERAGE PROGRESS
+===================================== */
+
+.employee-coverage-track {
+  width: 100%;
+  height: 8px;
+  background: #EEEEEE;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.employee-coverage-track div {
+  height: 100%;
+  background: #D71920;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.employee-skill-coverage small {
+  color: #777777;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* =====================================
+   ILUO LEVEL CARDS
+===================================== */
+
+.employee-level-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.employee-level-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 14px 5px;
+  background: #F5F5F5;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.employee-level-card:hover {
+  background: #FFF5F5;
+  border-color: #D71920;
+}
+
+.employee-level-card strong {
+  font-size: 21px;
+  color: #111111;
+}
+
+.employee-level-card span {
+  color: #777777;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* =====================================
+   DEPARTMENT OPERATIONS
+===================================== */
+
+.employee-operation-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.employee-operation-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+.employee-operation-row:last-child {
+  border-bottom: none;
+}
+
+.employee-operation-row > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.employee-operation-row strong {
+  color: #202020;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.employee-operation-row > div:first-child span {
+  color: #777777;
+  font-size: 11px;
+}
+
+.employee-operation-skill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.employee-operation-skill > span {
+  min-width: 38px;
+  color: #666666;
+  font-size: 12px;
+  text-align: right;
+}
+
+/* =====================================
+   ILUO BADGES
+===================================== */
+
+.employee-level-badge {
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.level-I {
+  color: #B91C1C;
+  background: #FEE2E2;
+}
+
+.level-L {
+  color: #B45309;
+  background: #FEF3C7;
+}
+
+.level-U {
+  color: #0369A1;
+  background: #E0F2FE;
+}
+
+.level-O {
+  color: #15803D;
+  background: #DCFCE7;
+}
+
+/* =====================================
+   EMPTY SKILLS
+===================================== */
+
+.employee-no-skills {
+  margin: 0;
+  padding: 18px;
+  color: #777777;
+  background: #F5F5F5;
+  border: 1px dashed #D1D1D1;
+  border-radius: 8px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 750px) {
+  .employee-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .employee-skill-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+  .employee-details {
+    padding: 16px;
+  }
+
+  .employee-details-section {
+    padding: 19px 0;
+  }
+
+  .employee-info-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .employee-level-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .employee-operation-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .employee-operation-skill {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .employee-profile h2 {
+    font-size: 16px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .employee-details-close,
+  .employee-level-card,
+  .employee-coverage-track div {
+    transition: none;
+  }
+}

@@ -1,0 +1,318 @@
+
+/* =====================================
+   TRAINING CARD
+===================================== */
+
+.training-card {
+  width: 100%;
+  min-width: 0;
+  padding: 20px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.training-card:hover {
+  border-color: #D71920;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.training-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.training-card-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D71920;
+  background: #FFF0F0;
+  border-radius: 9px;
+}
+
+.training-card-id {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.training-card-id span {
+  color: #777777;
+  font-size: 10px;
+}
+
+.training-card-id strong {
+  color: #202020;
+  font-size: 12px;
+}
+
+.training-status {
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Training Status */
+
+.training-status.pending {
+  color: #B45309;
+  background: #FEF3C7;
+}
+
+.training-status.in-progress {
+  color: #0369A1;
+  background: #E0F2FE;
+}
+
+.training-status.completed {
+  color: #15803D;
+  background: #DCFCE7;
+}
+
+/* =====================================
+   TITLE
+===================================== */
+
+.training-card-title {
+  margin: 21px 0;
+}
+
+.training-card-title h3 {
+  margin: 0 0 6px;
+  color: #202020;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.training-card-title p {
+  margin: 0;
+  color: #777777;
+  font-size: 11px;
+}
+
+/* =====================================
+   INFORMATION
+===================================== */
+
+.training-info-row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 15px;
+}
+
+.training-info-icon {
+  width: 33px;
+  height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3478D4;
+  background: #EFF6FF;
+  border-radius: 7px;
+}
+
+.training-info-icon.trainer-icon {
+  color: #15803D;
+  background: #DCFCE7;
+}
+
+.training-info-row div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.training-info-row span {
+  color: #777777;
+  font-size: 10px;
+}
+
+.training-info-row strong {
+  color: #404040;
+  font-size: 12px;
+}
+
+/* =====================================
+   DATES
+===================================== */
+
+.training-date-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 13px 0;
+  border-top: 1px solid #E5E5E5;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.training-date-section div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.training-date-section svg {
+  color: #D71920;
+}
+
+.training-date-section span {
+  color: #777777;
+  font-size: 10px;
+}
+
+.training-date-section strong {
+  color: #404040;
+  font-size: 11px;
+}
+
+/* =====================================
+   PROGRESS
+===================================== */
+
+.training-progress-section {
+  margin-top: 19px;
+}
+
+.training-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+}
+
+.training-progress-heading span {
+  color: #777777;
+  font-size: 11px;
+}
+
+.training-progress-heading strong {
+  color: #D71920;
+  font-size: 12px;
+}
+
+.training-progress-track {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  background: #E5E5E5;
+  border-radius: 20px;
+}
+
+.training-progress-fill {
+  height: 100%;
+  background: #D71920;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* =====================================
+   ACTIONS
+===================================== */
+
+.training-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #E5E5E5;
+}
+
+.training-card-actions button {
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.training-view-btn {
+  flex: 1;
+  color: #3478D4;
+  background: #EFF6FF;
+  border-color: #DBEAFE;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.training-edit-btn,
+.training-delete-btn {
+  width: 35px;
+}
+
+/* Edit */
+
+.training-edit-btn {
+  color: #D71920;
+  background: #FFF0F0;
+  border-color: #F5D0D0;
+}
+
+/* Delete */
+
+.training-delete-btn {
+  color: #DC4444;
+  background: #FEF2F2;
+  border-color: #FECACA;
+}
+
+/* Hover */
+
+.training-view-btn:hover {
+  background: #DBEAFE;
+}
+
+.training-edit-btn:hover {
+  background: #FEE2E2;
+}
+
+.training-delete-btn:hover {
+  background: #FEE2E2;
+}
+
+.training-card-actions button:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 450px) {
+  .training-card {
+    padding: 15px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .training-card,
+  .training-progress-fill,
+  .training-card-actions button {
+    transition: none;
+  }
+}

@@ -1,0 +1,253 @@
+
+/* =====================================
+   EMPLOYEE TABLE - CONTAINER
+===================================== */
+
+.employee-table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--line, #E5E5E5);
+  border-radius: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #D1D1D1 transparent;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* =====================================
+   TABLE HEADER
+===================================== */
+
+.employee-table thead {
+  background: #F5F5F5;
+}
+
+.employee-table th {
+  padding: 15px 16px;
+  color: var(--muted, #777777);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  border-bottom: 1px solid var(--line, #E5E5E5);
+}
+
+/* =====================================
+   TABLE BODY
+===================================== */
+
+.employee-table td {
+  padding: 13px 16px;
+  color: var(--text, #404040);
+  font-size: 12px;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+.employee-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.employee-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.employee-table tbody tr:hover {
+  background: #FFF5F5;
+}
+
+/* =====================================
+   EMPLOYEE PROFILE
+===================================== */
+
+.employee-table-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.employee-table-avatar {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #FFF0F0;
+  color: #D71920;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.employee-table-name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.employee-table-name strong {
+  color: var(--text, #202020);
+  font-size: 12px;
+}
+
+.employee-table-name span {
+  color: var(--muted, #777777);
+  font-size: 10px;
+}
+
+/* =====================================
+   BADGES
+===================================== */
+
+.employee-id-badge {
+  display: inline-block;
+  padding: 5px 8px;
+  color: #404040;
+  background: #F0F0F0;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.employee-shift-badge {
+  display: inline-block;
+  padding: 5px 9px;
+  color: #0369A1;
+  background: #E0F2FE;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* =====================================
+   ACTIONS
+===================================== */
+
+.employee-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.employee-table-actions button {
+  width: 31px;
+  height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #E5E5E5;
+  border-radius: 6px;
+  background: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.employee-table-actions button:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 2px;
+}
+
+/* =====================================
+   VIEW ACTION
+===================================== */
+
+.employee-view-action {
+  color: #15803D;
+}
+
+.employee-view-action:hover {
+  background: #F0FDF4;
+  border-color: #15803D;
+}
+
+/* =====================================
+   EDIT ACTION
+===================================== */
+
+.employee-edit-action {
+  color: #3478D4;
+}
+
+.employee-edit-action:hover {
+  background: #EFF6FF;
+  border-color: #3478D4;
+}
+
+/* =====================================
+   DELETE ACTION
+===================================== */
+
+.employee-delete-action {
+  color: #D71920;
+}
+
+.employee-delete-action:hover {
+  background: #FFF0F0;
+  border-color: #D71920;
+}
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.employee-table-empty {
+  padding: 55px 20px;
+  text-align: center;
+  background: #FFFFFF;
+  border: 1px solid var(--line, #E5E5E5);
+  border-radius: 10px;
+}
+
+.employee-table-empty svg {
+  color: #D71920;
+}
+
+.employee-table-empty h3 {
+  margin: 12px 0 5px;
+  color: var(--text, #202020);
+  font-size: 16px;
+}
+
+.employee-table-empty p {
+  margin: 0;
+  color: var(--muted, #777777);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .employee-table th,
+  .employee-table td {
+    padding: 12px;
+  }
+
+  .employee-table-avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .employee-table-actions {
+    gap: 5px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .employee-table tbody tr,
+  .employee-table-actions button {
+    transition: none;
+  }
+}

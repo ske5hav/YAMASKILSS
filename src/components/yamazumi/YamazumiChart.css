@@ -1,0 +1,402 @@
+
+/* =====================================
+   YAMAZUMI CHART
+   Garment Manufacturing ERP
+===================================== */
+
+.yamazumi-chart {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 14px;
+  padding: 22px;
+  margin-top: 20px;
+  color: #202020;
+}
+
+/* Header */
+
+.yamazumi-chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.yamazumi-chart-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  margin: 0 0 6px;
+  color: #111111;
+}
+
+.yamazumi-chart-header h2 svg {
+  color: #d71920;
+}
+
+.yamazumi-chart-header p {
+  margin: 0;
+  color: #777777;
+  font-size: 13px;
+}
+
+.yamazumi-takt-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fff1f1;
+  color: #d71920;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Summary Cards */
+
+.yamazumi-chart-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.yamazumi-summary-card {
+  padding: 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.yamazumi-summary-card span {
+  display: block;
+  color: #777777;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+.yamazumi-summary-card h3 {
+  margin: 0;
+  font-size: 23px;
+  color: #111111;
+}
+
+/* Legend */
+
+.yamazumi-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.yamazumi-chart-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #555555;
+  font-size: 12px;
+}
+
+.yamazumi-chart-legend i {
+  width: 11px;
+  height: 11px;
+  display: inline-block;
+  border-radius: 3px;
+}
+
+.legend-va {
+  background: #16a36a;
+}
+
+.legend-nnva {
+  background: #f59e0b;
+}
+
+.legend-waste {
+  background: #d71920;
+}
+
+.legend-takt {
+  background: #111111;
+}
+
+/* Chart Scroll */
+
+.yamazumi-chart-scroll {
+  width: 100%;
+  overflow-x: auto;
+  padding: 10px 5px 5px;
+}
+
+.yamazumi-chart-area {
+  display: flex;
+  min-width: 650px;
+  height: 350px;
+}
+
+/* Y Axis */
+
+.yamazumi-y-axis {
+  width: 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0 8px 35px 0;
+  color: #777777;
+  font-size: 11px;
+  text-align: right;
+}
+
+/* Plot */
+
+.yamazumi-plot {
+  position: relative;
+  flex: 1;
+  height: 100%;
+  border-bottom: 1px solid #cccccc;
+}
+
+/* Grid Lines */
+
+.yamazumi-grid-lines {
+  position: absolute;
+  inset: 0 0 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.yamazumi-grid-line {
+  width: 100%;
+  border-top: 1px dashed #e5e5e5;
+}
+
+/* Takt Line */
+
+.yamazumi-takt-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  border-top: 2px dashed #111111;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.yamazumi-takt-line span {
+  position: absolute;
+  right: 0;
+  top: -22px;
+  padding: 3px 7px;
+  background: #111111;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Bars */
+
+.yamazumi-bars {
+  position: absolute;
+  inset: 0 0 0 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  gap: 14px;
+  padding: 0 12px;
+}
+
+.yamazumi-bar-group {
+  position: relative;
+  flex: 1;
+  min-width: 65px;
+  max-width: 130px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.yamazumi-bar-container {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 35px;
+}
+
+.yamazumi-stacked-bar {
+  width: min(65%, 55px);
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 5px 5px 0 0;
+  background: #f1f1f1;
+  z-index: 1;
+  transition: height 0.3s ease;
+}
+
+.yamazumi-bar-segment {
+  width: 100%;
+  min-height: 0;
+  transition: height 0.3s ease;
+}
+
+.va-segment {
+  background: #16a36a;
+}
+
+.nnva-segment {
+  background: #f59e0b;
+}
+
+.waste-segment {
+  background: #d71920;
+}
+
+.yamazumi-total-label {
+  position: absolute;
+  bottom: calc(35px + 100% - 35px);
+  transform: translateY(-5px);
+  color: #333333;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.bottleneck-label {
+  color: #d71920;
+}
+
+/* Operation Names */
+
+.yamazumi-operation-name {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 32px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+  color: #555555;
+  font-size: 10px;
+  padding: 5px 2px;
+}
+
+.yamazumi-bottleneck-icon {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  color: #d71920;
+}
+
+/* X Axis */
+
+.yamazumi-x-axis-label {
+  text-align: center;
+  color: #777777;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+/* Empty State */
+
+.yamazumi-chart-empty {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #777777;
+  gap: 10px;
+}
+
+.yamazumi-chart-empty svg {
+  color: #d71920;
+}
+
+.yamazumi-chart-empty h3 {
+  color: #202020;
+  font-size: 16px;
+  margin: 0;
+}
+
+.yamazumi-chart-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* Insight */
+
+.yamazumi-chart-insight {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 13px 15px;
+  background: #fff5f5;
+  border: 1px solid #f4d0d0;
+  border-radius: 8px;
+  color: #a90f15;
+}
+
+.yamazumi-chart-insight svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.yamazumi-chart-insight p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .yamazumi-chart-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .yamazumi-chart {
+    padding: 15px;
+  }
+
+  .yamazumi-chart-header h2 {
+    font-size: 16px;
+  }
+
+  .yamazumi-chart-summary {
+    gap: 9px;
+  }
+
+  .yamazumi-summary-card {
+    padding: 12px;
+  }
+
+  .yamazumi-summary-card h3 {
+    font-size: 19px;
+  }
+
+  .yamazumi-chart-legend {
+    gap: 12px;
+  }
+
+  .yamazumi-chart-legend span {
+    font-size: 11px;
+  }
+}
