@@ -327,14 +327,14 @@ export default function CertificatePreview() {
     pdf.line(28, 164, 269, 164);
 
     // =====================================
-    // LEFT: BHUWAN COO SIGNATURE
+    // LEFT: BHUVAN COO SIGNATURE
     // =====================================
 
     pdf.setTextColor(215, 25, 32);
     pdf.setFont('times', 'italic');
     pdf.setFontSize(21);
 
-    pdf.text('Bhuwan', 72, 174, {
+    pdf.text('Bhuvan', 72, 174, {
       align: 'center'
     });
 
@@ -674,12 +674,12 @@ export default function CertificatePreview() {
 
             <div className="certificate-footer">
 
-              {/* BHUWAN COO */}
+              {/* BHUVAN COO */}
 
               <div className="certificate-signature">
 
                 <div className="certificate-signature-mark">
-                  Bhuwan
+                  Bhuvan
                 </div>
 
                 <div className="certificate-signature-line"></div>
